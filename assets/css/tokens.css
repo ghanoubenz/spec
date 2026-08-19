@@ -1,0 +1,236 @@
+/* ==========================================================================
+   SPEC OIL & GAS TECHNOLOGIES
+   DESIGN TOKENS  —  derived from SPEC Brand Guidelines v1.0 (May 2024)
+   --------------------------------------------------------------------------
+   SINGLE SOURCE OF TRUTH. Rebrand the entire site by editing this file only.
+
+   VISUAL BALANCE MANDATED BY BRAND:
+     55%   White / Mist
+     25%   Deep Navy / Graphite
+     12-15% Power Blue
+     5-8%  Signal Amber
+     rare  Energy Yellow (highlight only)
+
+   NOTE: Navy is used predominantly as TYPOGRAPHY and precision detail,
+   not as large background fills. This is intentional and matches the
+   55%-white balance defined by the brand.
+   ========================================================================== */
+
+:root {
+  /* ---------- CORE BRAND PALETTE (exact, from guidelines) --------------- */
+  --spec-navy:      #081F35;   /* Authority / corporate environment        */
+  --spec-graphite:  #20282F;   /* Dark neutral partner to navy             */
+  --spec-blue:      #075FC9;   /* Engineering / technology / digital energy*/
+  --spec-amber:     #FFB000;   /* Energy / action / emphasis               */
+  --spec-yellow:    #FFD029;   /* RARE highlight only                      */
+  --spec-steel:     #78838D;   /* Technical secondary                      */
+  --spec-mist:      #EEF2F5;   /* Light surface                            */
+  --spec-white:     #FFFFFF;
+
+  /* ---------- DERIVED TINTS & STATES ------------------------------------ */
+  --navy-90:   rgba(8, 31, 53, 0.90);
+  --navy-70:   rgba(8, 31, 53, 0.70);
+  --navy-55:   rgba(8, 31, 53, 0.55);
+  --navy-12:   rgba(8, 31, 53, 0.12);
+  --navy-06:   rgba(8, 31, 53, 0.06);
+
+  --blue-hover: #0552AE;       /* darkened Power Blue for :hover           */
+  --blue-wash:  #EAF2FD;       /* Power Blue tint surface                  */
+  --blue-line:  rgba(7, 95, 201, 0.22);
+
+  --amber-hover: #E69E00;      /* darkened Signal Amber for :hover         */
+  --amber-wash:  #FFF6E5;
+  --amber-line:  rgba(255, 176, 0, 0.35);
+
+  --steel-line:  rgba(120, 131, 141, 0.30);
+  --steel-grid:  rgba(120, 131, 141, 0.16);  /* module pattern 0.5pt       */
+
+  /* ACCESSIBILITY-CORRECTED SECONDARY TEXT.
+     Brand Steel #78838D scores only 3.87:1 on white and 3.44:1 on Mist —
+     both below the WCAG AA 4.5:1 minimum for body copy. --spec-slate is the
+     same hue darkened until it passes (5.47:1 on white, 4.86:1 on Mist).
+     Steel is therefore retained for RULES, GRIDS and DECORATION only,
+     never for running text. */
+  --spec-slate: #5C6B7A;
+
+  /* ---------- SEMANTIC ROLES -------------------------------------------- */
+  --text-primary:    var(--spec-navy);
+  --text-secondary:  var(--spec-slate);   /* AA-safe — see note above      */
+  --text-inverse:    var(--spec-white);
+  --text-inverse-dim: rgba(255, 255, 255, 0.72);
+
+  /* Amber scores 1.83:1 on white — unusable as text on light surfaces.
+     On light backgrounds amber is permitted only as a FILL (buttons, rails,
+     bars); small accent TEXT uses Power Blue, which scores 6.02:1. */
+  --accent-on-light: var(--spec-blue);
+  --accent-on-dark:  var(--spec-amber);
+
+  --surface:         var(--spec-white);
+  --surface-alt:     var(--spec-mist);
+  --surface-dark:    var(--spec-navy);
+  --surface-blue:    var(--blue-wash);
+
+  --accent:          var(--spec-amber);   /* CTA + emphasis                */
+  --accent-tech:     var(--spec-blue);    /* engineering / data            */
+
+  --border:          var(--navy-12);
+  --border-strong:   var(--spec-navy);
+  --border-tech:     var(--steel-line);
+
+  /* ---------- TYPOGRAPHY -------------------------------------------------
+     SITE-WIDE TYPEFACE: Montserrat.
+
+     NOTE: this replaces the type system in the SPEC Brand Guidelines
+     (DIN Next for headings, IBM Plex Sans for body). It was chosen for a
+     cleaner, more editorial feel. IBM Plex Mono is retained ONLY for
+     technical metadata strips, where a fixed-width face carries meaning
+     Montserrat cannot. To revert, restore DIN Next / IBM Plex Sans here —
+     nothing else references a family name directly.
+
+     Montserrat is geometric and runs WIDER than DIN at the same size, so
+     display tracking is tightened below to compensate.
+     ---------------------------------------------------------------------- */
+  --font-display: 'Montserrat', -apple-system, BlinkMacSystemFont,
+                  'Segoe UI', Roboto, sans-serif;
+  --font-body:    'Montserrat', -apple-system, BlinkMacSystemFont,
+                  'Segoe UI', Roboto, sans-serif;
+  --font-mono:    'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo,
+                  Consolas, monospace;
+
+  --font-elegant: var(--font-display);
+
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  /* ======================================================================
+     THE TYPE SCALE — canonical. Every heading, body run and label on the
+     site resolves to one of these five steps. Do not introduce ad-hoc
+     font-size values in section CSS; reach for a step instead. That
+     discipline is what makes the pages feel like one system.
+     ======================================================================
+       DISPLAY   hero only          38 → 72px
+       H2        every section head 30 → 48px
+       H3        every card title   20 → 26px
+       BODY      every paragraph    16 → 18px   lh 1.55
+       LABEL     every kicker       12px        tracking 0.16em
+     ====================================================================== */
+
+  /* DISPLAY — hero. 38px mobile / 56px tablet / 72px desktop. */
+  --h1-size: clamp(2.375rem, 1.35rem + 4.3vw, 4.5rem);
+  --h1-lh: 1.02;
+  --h1-ls: -0.032em;
+
+  /* H2 — the single size for EVERY section heading. 30 → 48px. */
+  --h2-size: clamp(1.875rem, 1.15rem + 3vw, 3rem);
+  --h2-lh: 1.08;
+  --h2-ls: -0.028em;
+
+  /* H3 — the single size for EVERY card title. 20 → 26px. */
+  --h3-size: clamp(1.25rem, 1.08rem + 0.7vw, 1.625rem);
+  --h3-lh: 1.28;
+  --h3-ls: -0.018em;
+
+  /* H4 — sub-card / small headings. */
+  --h4-size: clamp(1.0625rem, 1rem + 0.28vw, 1.1875rem);
+  --h4-lh: 1.4;
+  --h4-ls: -0.012em;
+
+  /* Engineering data display numerals */
+  --data-size: clamp(3rem, 2rem + 5vw, 6.5rem);
+  --data-lh: 0.9;
+  --data-ls: -0.035em;
+
+  /* BODY — 16px base, 18px lead. Nothing on the site sits below 14px
+     except mono metadata and the label step. */
+  --text-lg:      1.125rem;   /* 18px — section leads                      */
+  --text-base:    1rem;       /* 16px — all body copy                      */
+  --text-sm:      0.9375rem;  /* 15px — card copy, the practical floor     */
+  --text-caption: 0.8125rem;  /* 13px — mono metadata only                 */
+
+  --body-lh: 1.6;
+  --lead-lh: 1.55;
+  --caption-lh: 1.6;
+  --table-lh: 1.5;          /* 12/18                                       */
+
+  /* LABEL — the single kicker treatment site-wide (PROJECTS, SOLUTIONS,
+     CAPABILITY, NEWS). One size, one weight, one tracking, everywhere. */
+  --label-size: 0.75rem;      /* 12px */
+  --label-ls: 0.16em;
+  --label-weight: 500;
+
+  /* ---------- SPACING — 8px BASE UNIT (SPEC GRID) ------------------------
+     The only permitted vertical rhythm values. Section CSS should compose
+     from these rather than inventing clamp() values per component.
+     ---------------------------------------------------------------------- */
+  --u: 8px;
+  --space-1:  8px;
+  --space-2:  16px;
+  --space-3:  24px;
+  --space-4:  32px;
+  --space-5:  48px;
+  --space-6:  64px;
+  --space-7:  96px;
+  --space-8:  128px;
+
+  /* Legacy aliases — older component CSS still references these. */
+  --space-10: 80px;
+  --space-12: 96px;
+  --space-16: 128px;
+
+  /* SECTION RHYTHM — 72px mobile → 160px desktop. Every full section uses
+     this; nothing sets its own top/bottom padding. */
+  --section-y: clamp(72px, 40px + 6vw, 160px);
+  --section-y-tight: clamp(56px, 32px + 4vw, 112px);
+
+  /* ---------- GEOMETRY ---------------------------------------------------
+     Brand specifies SQUARED caps, MITER joints, BUTT ends.
+     Radii stay tight and engineered — never pill-soft.
+     ---------------------------------------------------------------------- */
+  --r-none: 0;
+  --r-xs: 2px;
+  --r-sm: 4px;
+  --r-md: 6px;
+  --r-lg: 8px;
+  --r-xl: 12px;
+  /* Fully-round geometry, reserved for the floating nav, hero badge and
+     hero CTAs. Structural surfaces stay square per the brand system. */
+  --r-pill: 999px;
+
+  --line: 1px;
+  --line-rail: 2px;        /* SPEC Rail = 1.0pt amber                       */
+  --line-icon: 1.5px;      /* Iconography = 1.5pt                           */
+  --line-grid: 0.5px;      /* Graphic pattern = 0.5pt                       */
+
+  /* ---------- LAYOUT ------------------------------------------------------ */
+  --container: 1420px;
+  --container-mid: 1180px;
+  --container-narrow: 900px;
+  --gutter: clamp(20px, 8px + 2.6vw, 48px);
+
+  /* ---------- MOTION ------------------------------------------------------ */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-tech: cubic-bezier(0.65, 0, 0.35, 1);
+  /* Slow-in, long settle — used for the market panel expansion so the
+     movement reads as controlled rather than springy. */
+  --ease-panel: cubic-bezier(0.32, 0.72, 0, 1);
+  --dur-fast: 150ms;
+  --dur: 300ms;
+  --dur-slow: 700ms;
+
+  /* Flat by default — elevation reserved for genuinely floating UI */
+  --shadow-nav: 0 1px 0 var(--navy-12);
+  --shadow-float: 0 20px 50px -20px rgba(8, 31, 53, 0.28);
+
+  --header-h: 78px;
+}
+
+/* Reduced-motion users get an instant, static experience. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur: 0ms;
+    --dur-slow: 0ms;
+  }
+}

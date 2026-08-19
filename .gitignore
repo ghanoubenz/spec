@@ -1,0 +1,16 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
+
+# Working files kept out of the repo
+reference/
+*.opt
+*.tmp
+*.bak
+
+# Dependencies (none today — guard in case a build step is added later)
+node_modules/

@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPEC Oil &amp; Gas Technologies — Turnkey Process Solutions</title>
+<meta name="description" content="SPEC is a vertically integrated engineering and fabrication company delivering turnkey process solutions to the oil and gas sector — engineering, procurement, fabrication and commissioning under single-point accountability.">
+<meta name="theme-color" content="#081F35">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/main.css">
+
+<!-- Marks the document as JS-capable BEFORE first paint. Scroll-reveal is
+     scoped to .js so that if scripting fails the content stays visible
+     rather than being permanently hidden at opacity:0. -->
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============================ HEADER ============================
+     Floating pill navigation. Overlays the hero media, then gains a solid
+     surface once the page scrolls past the hero.
+     ================================================================= -->
+<header class="header" id="header">
+
+  <div class="header__bar">
+    <div class="container header__inner">
+
+      <a class="brand" href="/" aria-label="SPEC Oil and Gas Technologies — home">
+        <img class="brand__mark" src="assets/img/spec-flame.svg" alt="">
+        <span class="brand__word">SPEC</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a class="nav__link" href="#equipment">Equipment</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="#solutions">Solutions</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="#projects">Projects</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="#news">News &amp; Media</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--primary btn--arrow header__cta" href="#contact">
+          Contact
+          <svg class="btn__arrow" viewBox="0 0 22 22" aria-hidden="true">
+            <circle cx="11" cy="11" r="10"/>
+            <path d="M7.6 11h6.8M11.6 8.2 14.4 11l-2.8 2.8"/>
+          </svg>
+        </a>
+
+        <button class="icon-btn" type="button" aria-label="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.4 15.4 4.1 4.1"/>
+          </svg>
+        </button>
+
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">
+          <span class="menu-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Mega panels removed along with the About / Services / Products
+       sections they pointed to — nav items above now link straight to a
+       section id instead of opening a dropdown. -->
+
+</header>
+
+<!-- Mobile drawer -->
+<div class="mobile-nav" id="mobileNav">
+  <a class="mobile-nav__link" href="#equipment"><span>Equipment</span><span class="idx">01</span></a>
+  <a class="mobile-nav__link" href="#solutions"><span>Solutions</span><span class="idx">02</span></a>
+  <a class="mobile-nav__link" href="#projects"><span>Projects</span><span class="idx">03</span></a>
+  <a class="mobile-nav__link" href="#news"><span>News &amp; Media</span><span class="idx">04</span></a>
+  <a class="btn btn--primary" href="#contact">Request a Quote</a>
+</div>
+
+<main id="main">
+
+  <!-- ============================ HERO ============================
+       Full-bleed media hero. To use real photography, drop a wide image at
+       assets/img/hero.jpg — .hero__media picks it up with no other change.
+       ================================================================= -->
+  <section class="hero">
+
+    <div class="hero__media" aria-hidden="true">
+
+      <!-- Hero video. muted + playsinline are both required or mobile
+           browsers refuse to autoplay. Navy background shows through until
+           the first frame paints, so there is never a white flash. -->
+      <video class="hero__video" id="heroVideo"
+             autoplay muted loop playsinline preload="auto">
+        <source src="assets/video/hero.mp4" type="video/mp4">
+      </video>
+
+      <!-- Scrim keeps the headline legible over whatever the video shows. -->
+      <span class="hero__scrim"></span>
+
+    </div>
+
+    <div class="container hero__inner">
+
+      <div class="hero__content">
+        <p class="badge">
+          <span class="badge__text">EPC / Process Technology</span>
+        </p>
+
+        <!-- Display headline, then a single descriptive sub-head. No body
+             paragraph — the photography and the project card carry the rest. -->
+        <h1 class="hero__title">
+          Engineering the process<span class="dot">.</span>
+        </h1>
+
+        <p class="hero__sub">
+          From process conditions to project delivery<span class="dot">.</span>
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn btn--pill btn--primary" href="#contact">Request a Quote</a>
+          <a class="btn btn--pill btn--ghost-light" href="#equipment">Our Capabilities</a>
+        </div>
+      </div>
+
+      <!-- Floating project card -->
+      <aside class="hero__card">
+        <a class="hero__card-link" href="#projects">
+          <span class="hero__card-visual">
+            <video class="hero__card-video" id="cardVideo"
+                   autoplay muted loop playsinline preload="metadata">
+              <source src="assets/video/project-card.mp4" type="video/mp4">
+            </video>
+            <span class="hero__card-tag">
+              <span class="hero__card-value">12,000</span>
+              <span class="hero__card-unit">BPSD</span>
+            </span>
+          </span>
+          <span class="hero__card-body">
+            <span class="hero__card-title">Modular gasoline complex delivered for Al Barham Group</span>
+            <span class="hero__card-meta">Project</span>
+          </span>
+        </a>
+      </aside>
+
+    </div>
+
+    <!-- ================= CERTIFICATIONS TICKER =================
+         Two identical groups sit side by side inside one track; the track
+         translates exactly -50%, so the second group lands precisely where
+         the first began and the loop is seamless with no visible reset.
+         The second group is aria-hidden so screen readers hear the list once.
+    -->
+    <div class="hero__certs">
+      <div class="certs-ticker" role="region" aria-label="Certifications and standards">
+        <div class="certs-ticker__track">
+
+          <ul class="certs-ticker__group">
+            <li class="cert-chip"><svg class="cert-chip__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.4 12.3 2.5 2.5 4.7-5"/></svg><span class="cert-chip__label">ISO 9001</span></li>
+            <li class="cert-chip"><svg class="cert-chip__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.4 12.3 2.5 2.5 4.7-5"/></svg><span class="cert-chip__label">ISO 14001</span></li>
+            <li class="cert-chip"><svg class="cert-chip__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.4 12.3 2.5 2.5 4.7-5"/></svg><span class="cert-chip__label">ISO 45001</span></li>
+            <li class="cert-chip"><svg class="cert-chip__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.4 12.3 2.5 2.5 4.7-5"/></svg><span class="cert-chip__label">ASME</span></li>
+            <li class="cert-chip"><svg class="cert-chip__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.4 12.3 2.5 2.5 4.7-5"/></svg><span class="cert-chip__label">API</span></li>
+            <li class="cert-chip"><svg class="cert-chip__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.4 12.3 2.5 2.5 4.7-5"/></svg><span class="cert-chip__label">PED</span></li>
+            <li class="cert-chip"><svg class="cert-chip__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.4 12.3 2.5 2.5 4.7-5"/></svg><span class="cert-chip__label">National Board</span></li>
+            <li class="cert-chip"><svg class="cert-chip__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.4 12.3 2.5 2.5 4.7-5"/></svg><span class="cert-chip__label">ITP / QA-QC Approved</span></li>
+          </ul>
+
+          <ul class="certs-ticker__group" aria-hidden="true">
+            <li class="cert-chip"><svg class="cert-chip__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.4 12.3 2.5 2.5 4.7-5"/></svg><span class="cert-chip__label">ISO 9001</span></li>
+            <li class="cert-chip"><svg class="cert-chip__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.4 12.3 2.5 2.5 4.7-5"/></svg><span class="cert-chip__label">ISO 14001</span></li>
+            <li class="cert-chip"><svg class="cert-chip__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.4 12.3 2.5 2.5 4.7-5"/></svg><span class="cert-chip__label">ISO 45001</span></li>
+            <li class="cert-chip"><svg class="cert-chip__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.4 12.3 2.5 2.5 4.7-5"/></svg><span class="cert-chip__label">ASME</span></li>
+            <li class="cert-chip"><svg class="cert-chip__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.4 12.3 2.5 2.5 4.7-5"/></svg><span class="cert-chip__label">API</span></li>
+            <li class="cert-chip"><svg class="cert-chip__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.4 12.3 2.5 2.5 4.7-5"/></svg><span class="cert-chip__label">PED</span></li>
+            <li class="cert-chip"><svg class="cert-chip__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.4 12.3 2.5 2.5 4.7-5"/></svg><span class="cert-chip__label">National Board</span></li>
+            <li class="cert-chip"><svg class="cert-chip__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.4 12.3 2.5 2.5 4.7-5"/></svg><span class="cert-chip__label">ITP / QA-QC Approved</span></li>
+          </ul>
+
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ======================= SPEC AT A GLANCE =======================
+       Modular editorial grid. Cells are deliberately unequal and several
+       are intentionally empty — the whitespace and the photography
+       interrupting the data rhythm are what carry the composition.
+       Hairlines come from a 1px grid gap over a mist-coloured ground.
+       ================================================================= -->
+  <section class="section glance" aria-labelledby="glanceTitle">
+    <div class="container">
+      <div class="glance__grid reveal">
+
+        <!-- Row 1 -->
+        <div class="glance-cell glance-cell--intro">
+          <p class="meta glance__kicker">01 / Capability</p>
+          <h2 class="sec-h2 glance__title" id="glanceTitle">SPEC at a glance</h2>
+          <p class="glance__sub">
+            Integrated engineering, fabrication and project delivery capability.
+          </p>
+        </div>
+
+        <div class="glance-cell glance-cell--metric">
+          <span class="glance__value" data-count="5">5</span>
+          <span class="glance__label"><i class="glance__sq" aria-hidden="true"></i>Global engineering &amp; fabrication facilities</span>
+        </div>
+
+        <figure class="glance-cell glance-cell--media">
+          <img src="assets/img/products/glycol-4.jpg" alt="Glycol contactor column at a SPEC facility" loading="lazy">
+        </figure>
+
+        <!-- Row 2 -->
+        <div class="glance-cell glance-cell--metric">
+          <span class="glance__value" data-count="4">4</span>
+          <span class="glance__label"><i class="glance__sq" aria-hidden="true"></i>Countries of permanent operation</span>
+        </div>
+
+        <figure class="glance-cell glance-cell--media">
+          <img src="assets/img/products/Molecular-Sieve-Dehydration.jpg" alt="Molecular sieve dehydration towers" loading="lazy">
+        </figure>
+
+        <div class="glance-cell glance-cell--void" aria-hidden="true"></div>
+
+        <div class="glance-cell glance-cell--metric">
+          <span class="glance__value"><span data-count="25">25</span><span class="glance__plus">+</span></span>
+          <span class="glance__label"><i class="glance__sq" aria-hidden="true"></i>Process packages engineered &amp; fabricated</span>
+        </div>
+
+        <!-- Row 3 -->
+        <div class="glance-cell glance-cell--void" aria-hidden="true"></div>
+
+        <div class="glance-cell glance-cell--metric glance-cell--wide">
+          <span class="glance__value" data-count="6">6</span>
+          <span class="glance__label"><i class="glance__sq" aria-hidden="true"></i>Disciplines delivered under one contract</span>
+          <p class="glance__disciplines">
+            Engineering · Procurement · Fabrication · Construction · Commissioning · Project Delivery
+          </p>
+        </div>
+
+        <figure class="glance-cell glance-cell--media">
+          <img src="assets/img/products/pwt-2.jpg" alt="Insulated process vessel skid fabricated by SPEC" loading="lazy">
+        </figure>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== EQUIPMENT SHOWCASE ====================
+       Left: statement + CTA.  Right: horizontal equipment carousel driven
+       by scroll-snap, with prev/next controls and a progress indicator.
+       Photography is SPEC's own equipment, pulled from the existing site.
+       ============================================================= -->
+  <section class="section equip" id="equipment">
+    <div class="container equip__grid">
+
+      <div class="equip__intro reveal">
+        <span class="tag"><span class="tag__dot" aria-hidden="true"></span>Equipment</span>
+
+        <h2 class="sec-h2 equip__title">
+          Process equipment, engineered and built under one roof<span class="dot">.</span>
+        </h2>
+
+        <p class="equip__text">
+          Designed by our engineers, fabricated in our own facilities, and
+          tested before they ship.
+        </p>
+
+        <a class="arrow-link" href="#solutions">
+          <span class="arrow-link__btn" aria-hidden="true">
+            <svg class="arrow-ne" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </span>
+          <span class="arrow-link__label">All Solutions</span>
+        </a>
+      </div>
+
+      <div class="equip__slider reveal">
+
+        <div class="equip__viewport" id="equipViewport" tabindex="0"
+             role="group" aria-label="Equipment gallery — scrollable">
+          <ul class="equip__track">
+            <li class="equip-slide">
+              <img src="assets/img/products/Amine-Sweetening-10.jpg" alt="Amine sweetening unit fabricated by SPEC" loading="lazy"
+                   data-title="Amine Sweetening"
+                   data-desc="Removes H&sup2;S and CO&sup2; from sour gas streams to bring the product on to sales-gas specification.">
+            </li>
+            <li class="equip-slide">
+              <img src="assets/img/products/glycol-4.jpg" alt="Glycol dehydration package" loading="lazy"
+                   data-title="Glycol Dehydration"
+                   data-desc="Strips water vapour from the gas stream to prevent hydrate formation and meet pipeline dew-point limits.">
+            </li>
+            <li class="equip-slide">
+              <img src="assets/img/products/Separators.jpg" alt="Separator package on site" loading="lazy"
+                   data-title="Gas Filter Separators"
+                   data-desc="Removes liquids and particulates upstream of compression and treating equipment, protecting downstream assets.">
+            </li>
+            <li class="equip-slide">
+              <img src="assets/img/products/Separators.jpg" alt="Two and three phase separator vessels" loading="lazy"
+                   data-title="Phase Separators"
+                   data-desc="Two and three-phase vessels separating gas, oil and water at design pressure and temperature.">
+            </li>
+            <li class="equip-slide">
+              <img src="assets/img/products/compressor-package-2.jpg" alt="Compressor package skid" loading="lazy"
+                   data-title="Compressor Packages"
+                   data-desc="Fully dressed compression skids built and tested to ASME and API codes before dispatch.">
+            </li>
+            <li class="equip-slide">
+              <img src="assets/img/products/pwt-2.jpg" alt="Produced water treatment train" loading="lazy"
+                   data-title="Produced Water Treatment"
+                   data-desc="Hydrocyclone, CPI, DAF and IGF trains treating produced water to discharge or re-injection specification.">
+            </li>
+            <li class="equip-slide">
+              <img src="assets/img/products/Molecular-Sieve-Dehydration.jpg" alt="Molecular sieve dehydration unit" loading="lazy"
+                   data-title="Molecular Sieve Dehydration"
+                   data-desc="Deep dehydration for cryogenic and NGL recovery service, where glycol alone cannot reach the required dew point.">
+            </li>
+          </ul>
+        </div>
+
+        <div class="equip__footer">
+          <div class="equip__meta" aria-live="polite">
+            <h3 class="equip__meta-title" id="equipTitle">Amine Sweetening</h3>
+            <p class="equip__meta-desc" id="equipDesc">Removes H&sup2;S and CO&sup2; from sour gas streams to bring the product on to sales-gas specification.</p>
+          </div>
+
+          <div class="equip__controls">
+            <div class="equip__progress" aria-hidden="true">
+              <span class="equip__progress-bar" id="equipProgress"></span>
+            </div>
+            <div class="equip__nav">
+              <button class="round-btn" type="button" id="equipPrev" aria-label="Previous equipment">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg>
+              </button>
+              <button class="round-btn" type="button" id="equipNext" aria-label="Next equipment">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== MARKETS ========================
+       Three stacked layers: black ground, a photograph that scales up
+       slowly as the section passes through the viewport, and the content.
+       Each card widens and reveals its own photograph on hover / focus.
+       ========================================================== -->
+  <section class="markets" id="markets">
+    <div class="markets__frame">
+
+      <div class="markets__bg" aria-hidden="true">
+        <img class="markets__bg-img" id="marketsBg"
+             src="assets/img/products/gasco.jpg" alt="" loading="lazy">
+        <span class="markets__scrim"></span>
+      </div>
+
+      <div class="container markets__inner">
+
+        <span class="badge-dark">Serving</span>
+
+        <h2 class="sec-h2 sec-h2--inverse markets__title">
+          Solutions across the hydrocarbon value chain<span class="dot">.</span>
+        </h2>
+        <p class="markets__lead">
+          Process capability engineered for every stage — from wellhead
+          separation through to petrochemical feedstock.
+        </p>
+
+        <ul class="mkt-cards">
+
+          <li class="mkt-card">
+            <div class="mkt-card__body">
+              <span class="mkt-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 3v18M12 3 6 21M12 3l6 18M8 13h8"/></svg>
+              </span>
+              <h3 class="mkt-card__title">Upstream</h3>
+              <p class="mkt-card__text">Separation and stabilisation packages for wellhead and field development.</p>
+              <ul class="mkt-card__list">
+                <li>Phase separation</li>
+                <li>Early production facilities</li>
+              </ul>
+            </div>
+            <div class="mkt-card__photo">
+              <img src="assets/img/products/separatores.jpg" alt="Separator vessels fabricated by SPEC" loading="lazy">
+            </div>
+          </li>
+
+          <li class="mkt-card">
+            <div class="mkt-card__body">
+              <span class="mkt-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M3 9h18M3 15h18M7 9V5M17 15v4"/><circle cx="7" cy="15" r="2"/><circle cx="17" cy="9" r="2"/></svg>
+              </span>
+              <h3 class="mkt-card__title">Midstream / Gas</h3>
+              <p class="mkt-card__text">Conditioning, compression and NGL recovery to pipeline specification.</p>
+              <ul class="mkt-card__list">
+                <li>Compression packages</li>
+                <li>Dew point control</li>
+              </ul>
+            </div>
+            <div class="mkt-card__photo">
+              <img src="assets/img/products/compressor-package-2.jpg" alt="Compressor package built by SPEC" loading="lazy">
+            </div>
+          </li>
+
+          <li class="mkt-card">
+            <div class="mkt-card__body">
+              <span class="mkt-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 21V10l4-3v14M14 21V6l6-3v18M4 21h16M8 13h4M14 13h4"/></svg>
+              </span>
+              <h3 class="mkt-card__title">Downstream / Refining</h3>
+              <p class="mkt-card__text">Hydro-treating, distillation and stabilisation — modular or stick-built.</p>
+              <ul class="mkt-card__list">
+                <li>Modular refineries</li>
+                <li>Crude stabilisation</li>
+              </ul>
+            </div>
+            <div class="mkt-card__photo">
+              <img src="assets/img/products/Amine-Sweetening-10.jpg" alt="Gas treating skid fabricated by SPEC" loading="lazy">
+            </div>
+          </li>
+
+          <li class="mkt-card">
+            <div class="mkt-card__body">
+              <span class="mkt-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.2"/><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><path d="m6.7 7.3 3.6 3.4M17.3 7.3l-3.6 3.4M6.7 16.7l3.6-3.4M17.3 16.7l-3.6-3.4"/></svg>
+              </span>
+              <h3 class="mkt-card__title">Petrochemicals</h3>
+              <p class="mkt-card__text">Feed preparation and treating for on-specification petrochemical feedstock.</p>
+              <ul class="mkt-card__list">
+                <li>Molecular sieve units</li>
+                <li>Feed treating</li>
+              </ul>
+            </div>
+            <div class="mkt-card__photo">
+              <img src="assets/img/products/Molecular-Sieve-Dehydration.jpg" alt="Molecular sieve dehydration towers" loading="lazy">
+            </div>
+          </li>
+
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SOLUTIONS CAROUSEL ====================
+       Continues straight out of the darkness the Markets section ends in.
+       The track bleeds past the right edge so the next card is always
+       partly visible — the cue that there is more to see.
+       ============================================================= -->
+  <section class="solutions" id="solutions">
+
+    <div class="container solutions__head">
+      <div class="solutions__intro">
+        <span class="badge-dark">Solutions</span>
+        <h2 class="sec-h2 sec-h2--inverse solutions__title">
+          Process solutions.<br>Engineered to perform<span class="dot">.</span>
+        </h2>
+        <p class="solutions__lead">
+          Integrated process solutions designed around feed conditions,
+          operating requirements and project objectives.
+        </p>
+      </div>
+
+      <div class="solutions__nav">
+        <button class="round-btn round-btn--light" type="button" id="solPrev" aria-label="Previous solutions">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg>
+        </button>
+        <button class="round-btn round-btn--light" type="button" id="solNext" aria-label="Next solutions">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="solutions__viewport" id="solViewport" tabindex="0"
+         role="group" aria-label="Process solutions — scrollable">
+      <ul class="solutions__track">
+
+        <li class="sol-card">
+          <a class="sol-card__link" href="#contact">
+            <span class="sol-card__media">
+              <img src="assets/img/products/Amine-Sweetening.jpg" alt="Amine sweetening plant built by SPEC" loading="lazy">
+            </span>
+            <span class="sol-card__body">
+              <span class="sol-card__eyebrow">Gas Processing</span>
+              <span class="sol-card__title">Gas Sweetening</span>
+              <span class="sol-card__text">Amine treatment engineered around gas composition, H&sup2;S and CO&sup2; content, and downstream sales-gas specification.</span>
+              <span class="sol-card__cta">View Solution<svg class="arrow-ne" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+          </a>
+        </li>
+
+        <li class="sol-card">
+          <a class="sol-card__link" href="#contact">
+            <span class="sol-card__media">
+              <img src="assets/img/products/glycol-4.jpg" alt="Glycol dehydration package" loading="lazy">
+            </span>
+            <span class="sol-card__body">
+              <span class="sol-card__eyebrow">Gas Conditioning</span>
+              <span class="sol-card__title">Gas Dehydration</span>
+              <span class="sol-card__text">Glycol and molecular sieve units removing water vapour to meet pipeline dew point and prevent hydrate formation.</span>
+              <span class="sol-card__cta">View Solution<svg class="arrow-ne" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+          </a>
+        </li>
+
+        <li class="sol-card">
+          <a class="sol-card__link" href="#contact">
+            <span class="sol-card__media">
+              <img src="assets/img/products/Molecular-Sieve-Dehydration.jpg" alt="Molecular sieve dehydration towers" loading="lazy">
+            </span>
+            <span class="sol-card__body">
+              <span class="sol-card__eyebrow">NGL &amp; LPG</span>
+              <span class="sol-card__title">Hydrocarbon Recovery</span>
+              <span class="sol-card__text">Dew point control, cryogenic plants and NGL/LPG recovery trains sized to feed composition and product targets.</span>
+              <span class="sol-card__cta">View Solution<svg class="arrow-ne" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+          </a>
+        </li>
+
+        <li class="sol-card">
+          <a class="sol-card__link" href="#contact">
+            <span class="sol-card__media">
+              <img src="assets/img/products/separatores.jpg" alt="Separator vessels fabricated by SPEC" loading="lazy">
+            </span>
+            <span class="sol-card__body">
+              <span class="sol-card__eyebrow">Oil Processing</span>
+              <span class="sol-card__title">Oil Treatment &amp; Stabilisation</span>
+              <span class="sol-card__text">Crude and condensate stabilisation, heater treaters and electrostatic desalting to export specification.</span>
+              <span class="sol-card__cta">View Solution<svg class="arrow-ne" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+          </a>
+        </li>
+
+        <li class="sol-card">
+          <a class="sol-card__link" href="#contact">
+            <span class="sol-card__media">
+              <img src="assets/img/products/pwt-2.jpg" alt="Produced water treatment train" loading="lazy">
+            </span>
+            <span class="sol-card__body">
+              <span class="sol-card__eyebrow">Water Treatment</span>
+              <span class="sol-card__title">Produced Water Treatment</span>
+              <span class="sol-card__text">Hydrocyclone, CPI, DAF and IGF trains treating produced water for discharge or re-injection duty.</span>
+              <span class="sol-card__cta">View Solution<svg class="arrow-ne" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+          </a>
+        </li>
+
+        <li class="sol-card">
+          <a class="sol-card__link" href="#contact">
+            <span class="sol-card__media">
+              <img src="assets/img/products/compressor-package-2.jpg" alt="Compressor package skid" loading="lazy">
+            </span>
+            <span class="sol-card__body">
+              <span class="sol-card__eyebrow">Rotating Equipment</span>
+              <span class="sol-card__title">Compression &amp; Conditioning</span>
+              <span class="sol-card__text">Fully dressed compression skids with utilities and ancillaries, tested to ASME and API codes before dispatch.</span>
+              <span class="sol-card__cta">View Solution<svg class="arrow-ne" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+          </a>
+        </li>
+
+        <li class="sol-card">
+          <a class="sol-card__link" href="#contact">
+            <span class="sol-card__media">
+              <img src="assets/img/products/Separators.jpg" alt="Two and three phase separators" loading="lazy">
+            </span>
+            <span class="sol-card__body">
+              <span class="sol-card__eyebrow">Separation</span>
+              <span class="sol-card__title">Phase Separation Packages</span>
+              <span class="sol-card__text">Two and three-phase separators, filter separators and free water knock-out vessels for wellhead and inlet duty.</span>
+              <span class="sol-card__cta">View Solution<svg class="arrow-ne" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+          </a>
+        </li>
+
+        <li class="sol-card">
+          <a class="sol-card__link" href="#projects">
+            <span class="sol-card__media">
+              <img src="assets/img/products/gasco.jpg" alt="Modular process facility built by SPEC" loading="lazy">
+            </span>
+            <span class="sol-card__body">
+              <span class="sol-card__eyebrow">Turnkey EPCC</span>
+              <span class="sol-card__title">Modular Process Facilities</span>
+              <span class="sol-card__text">Complete process plants engineered, fabricated and shipped as modules for assembly on site.</span>
+              <span class="sol-card__cta">View Solution<svg class="arrow-ne" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+          </a>
+        </li>
+
+      </ul>
+    </div>
+
+    <div class="container">
+      <div class="solutions__progress" aria-hidden="true">
+        <span class="solutions__progress-bar" id="solProgress"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= PROJECTS =========================
+       FULL-WIDTH FEATURED PROJECT SLIDER.
+
+       One slide per project. The dominant image fills most of the viewport
+       with the next slide peeking in at the right edge. The detail block
+       below (title / summary / meta / CTA) is driven from the ACTIVE slide's
+       data-* attributes, so adding a project means appending one <li> —
+       the dots, arrows and detail panel all pick it up automatically.
+
+       CMS mapping per slide: image / title / summary / location / scope /
+       client / href.
+       ============================================================= -->
+  <section class="featured" id="projects">
+
+    <div class="container featured__head">
+      <div class="featured__intro">
+        <span class="label label--plain featured__label">Projects</span>
+        <h2 class="sec-h2 sec-h2--wide featured__title">Delivered in real operating environments<span class="dot">.</span></h2>
+        <p class="featured__lead">
+          Refining, gas processing and stabilisation facilities across Iraq,
+          the Gulf and Pakistan.
+        </p>
+      </div>
+      <a class="featured__viewall" href="#contact">
+        View all projects
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5 19.5 12l-6 5.5"/></svg>
+      </a>
+    </div>
+
+    <div class="featured__stage" id="featStage" tabindex="0"
+         role="group" aria-label="Featured projects — scrollable">
+      <ul class="featured__track">
+
+        <li class="feat-slide"
+            data-title="Modular Gasoline Production Complex"
+            data-summary="A grassroots 12,000 BPD complex processing straight-run naphtha and untreated natural gasoline through hydrotreater, semi-regenerative reformer and isomerisation units — producing Euro V gasoline for the Iraqi market."
+            data-meta="Kirkuk, Iraq · Lump-Sum EPCC · Al-Barham Group">
+          <img src="assets/img/products/gasco.jpg" alt="Modular gasoline production complex delivered by SPEC" loading="lazy">
+          <span class="feat-slide__tag">12,000 BPD</span>
+        </li>
+
+        <li class="feat-slide"
+            data-title="Gasoline Production Complex"
+            data-summary="Engineering, procurement, construction and commissioning of a 6,500 BPD complex with all related utilities, tankage, loading and unloading, auxiliaries and buildings."
+            data-meta="Iraq · Lump-Sum EPCC · Fox Oil Company">
+          <img src="assets/img/products/Molecular-Sieve-Dehydration.jpg" alt="Gasoline production complex process units" loading="lazy">
+          <span class="feat-slide__tag">6,500 BPD</span>
+        </li>
+
+        <li class="feat-slide"
+            data-title="Gambat Gas Field — Phase 3"
+            data-summary="Lump-sum turnkey EPCC for the third phase of the field, executed on a modular philosophy with equipment pre-packaged at our ASME and ISO certified JAFZA facility to minimise site construction on difficult terrain."
+            data-meta="Pakistan · Lump-Sum Turnkey EPCC · Modular">
+          <img src="assets/img/products/compressor-package-2.jpg" alt="Gas processing facility built by SPEC" loading="lazy">
+          <span class="feat-slide__tag">60 MMSCFD</span>
+        </li>
+
+        <li class="feat-slide"
+            data-title="West Qurna-1 Wet Crude Treatment"
+            data-summary="Modular coalescer and balance vessel skids delivered for the wet crude treatment system. Each assembled module weighed over 100 tonnes and stood higher than two storeys."
+            data-meta="Iraq · Modular Skid Packages · Exxon">
+          <img src="assets/img/products/pwt-2.jpg" alt="Modular coalescer and balance vessel skid" loading="lazy">
+          <span class="feat-slide__tag">50,000 BOPD</span>
+        </li>
+
+        <li class="feat-slide"
+            data-title="LPG Processing Plant — FEED"
+            data-summary="Front-end engineering design for a 100 MMSCFD LPG processing facility, defining process configuration and equipment selection ahead of execution."
+            data-meta="Nigeria · FEED · Sentinel Energy">
+          <img src="assets/img/products/Amine-Sweetening.jpg" alt="LPG processing facility" loading="lazy">
+          <span class="feat-slide__tag">100 MMSCFD</span>
+        </li>
+
+      </ul>
+    </div>
+
+    <div class="container featured__detail">
+      <div class="featured__text" aria-live="polite">
+        <h3 class="featured__name" id="featTitle">Modular Gasoline Production Complex</h3>
+        <p class="featured__summary" id="featSummary"></p>
+        <p class="meta featured__meta" id="featMeta"></p>
+      </div>
+      <a class="featured__more" href="#contact">
+        Find out more
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5 19.5 12l-6 5.5"/></svg>
+      </a>
+    </div>
+
+    <div class="container featured__controls">
+      <div class="featured__arrows">
+        <button class="circ-btn" type="button" id="featPrev" aria-label="Previous project">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg>
+        </button>
+        <button class="circ-btn" type="button" id="featNext" aria-label="Next project">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+        </button>
+      </div>
+      <div class="featured__dots" id="featDots" role="tablist" aria-label="Select project"></div>
+    </div>
+  </section>
+
+  <!-- ============================ NEWS ==========================
+       Editorial news grid. 2 featured (span 3) + 3 supporting (span 2)
+       on a 6-column bed. Content and photography are the real articles
+       from spec-pro.com/news. Adding an item is one <li>.
+       CMS mapping: image / date / category / title / excerpt / href.
+       ============================================================= -->
+  <section class="section news" id="news">
+    <div class="container">
+
+      <div class="news__head">
+        <div class="news__intro">
+          <span class="tag"><span class="tag__dot" aria-hidden="true"></span>News &amp; Insights</span>
+          <h2 class="sec-h2 news__title">Contract awards and project milestones<span class="dot">.</span></h2>
+        </div>
+        <p class="news__lead">
+          Announcements from across our engineering, fabrication and
+          project delivery operations.
+        </p>
+        <a class="link-tech news__cta" href="#contact">
+          View all news
+          <svg class="arrow-ne" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+      </div>
+
+      <ul class="news__grid">
+
+        <!-- ---------- Featured (2 × span-3) ---------- -->
+        <li class="news-card news-card--feature">
+          <a class="news-card__link" href="#contact">
+            <span class="news-card__media">
+              <img src="assets/img/news/adipec.jpg" alt="SPEC 3D scale model displayed at ADIPEC" loading="lazy">
+            </span>
+            <span class="news-card__body">
+              <span class="news-card__kicker">
+                <time datetime="2022-01-03">03 Jan 2022</time><span class="news-card__cat">Exhibition</span>
+              </span>
+              <span class="news-card__title">SPEC showcases 6,500 BPD gasoline complex at ADIPEC</span>
+              <span class="news-card__text">
+                A 3D scale model of the Fox Oil Company gasoline production complex —
+                covering utilities, tankage, loading and auxiliaries — displayed at
+                ADIPEC in partnership with the USA Pavilion.
+              </span>
+              <span class="news-card__more">Read more<svg class="arrow-ne" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+          </a>
+        </li>
+
+        <li class="news-card news-card--feature">
+          <a class="news-card__link" href="#contact">
+            <span class="news-card__media">
+              <img src="assets/img/news/kirkuk-1.jpg" alt="SPEC Energy DMCC and Al-Barham Group contract signing" loading="lazy">
+            </span>
+            <span class="news-card__body">
+              <span class="news-card__kicker">
+                <time datetime="2019-09-06">06 Sep 2019</time><span class="news-card__cat">Contract Award</span>
+              </span>
+              <span class="news-card__title">SPEC Energy DMCC awarded 12,000 BPD EPCC contract in Kirkuk</span>
+              <span class="news-card__text">
+                Integrated EPCC contract from Al-Barham Group for a modular grassroots
+                gasoline complex producing premium Euro V gasoline for the Iraqi market.
+              </span>
+              <span class="news-card__more">Read more<svg class="arrow-ne" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+          </a>
+        </li>
+
+        <!-- ---------- Supporting (3 × span-2) ---------- -->
+        <li class="news-card">
+          <a class="news-card__link" href="#contact">
+            <span class="news-card__media">
+              <img src="assets/img/news/kirkuk-2.jpg" alt="Contract signing at SPEC offices" loading="lazy">
+            </span>
+            <span class="news-card__body">
+              <span class="news-card__kicker">
+                <time datetime="2017-04-04">04 Apr 2017</time><span class="news-card__cat">Delivery</span>
+              </span>
+              <span class="news-card__title">Modular skids delivered for Exxon West Qurna-1</span>
+              <span class="news-card__text">
+                Coalescer and balance vessel modules over 100 tonnes each, standing
+                higher than two storeys.
+              </span>
+              <span class="news-card__more">Read more<svg class="arrow-ne" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+          </a>
+        </li>
+
+        <li class="news-card">
+          <a class="news-card__link" href="#contact">
+            <span class="news-card__media">
+              <img src="assets/img/products/gasco.jpg" alt="Modular process facility at JAFZA" loading="lazy">
+            </span>
+            <span class="news-card__body">
+              <span class="news-card__kicker">
+                <time datetime="2016-04-10">10 Apr 2016</time><span class="news-card__cat">Contract Award</span>
+              </span>
+              <span class="news-card__title">Lump-sum turnkey EPCC awarded for Gambat Gas Field</span>
+              <span class="news-card__text">
+                60 MMSCFD third phase, executed modular from our ASME and ISO
+                certified JAFZA facility.
+              </span>
+              <span class="news-card__more">Read more<svg class="arrow-ne" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+          </a>
+        </li>
+
+        <li class="news-card">
+          <a class="news-card__link" href="#contact">
+            <span class="news-card__media">
+              <img src="assets/img/products/separatores.jpg" alt="SPEC engineering operations" loading="lazy">
+            </span>
+            <span class="news-card__body">
+              <span class="news-card__kicker">
+                <time datetime="2017-01-05">05 Jan 2017</time><span class="news-card__cat">Operations</span>
+              </span>
+              <span class="news-card__title">New engineering office opens in Bucharest</span>
+              <span class="news-card__text">
+                Three floors housing over 60 engineers across process, mechanical,
+                piping, electrical, instrumentation and civil disciplines.
+              </span>
+              <span class="news-card__more">Read more<svg class="arrow-ne" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+          </a>
+        </li>
+
+      </ul>
+    </div>
+  </section>
+
+
+  <!-- ============================ FAQ ============================ -->
+  <section class="section">
+    <div class="container container--mid">
+      <div class="sec-head">
+        <p class="label sec-head__label">Questions</p>
+        <h2 class="sec-h2">Frequently asked<span class="dot">.</span></h2>
+      </div>
+
+      <div class="faq" id="faq">
+
+        <div class="faq__item">
+          <h3>
+            <button class="faq__trigger" aria-expanded="false" aria-controls="faq-1">
+              <span>What does &ldquo;vertically integrated&rdquo; mean for my project?</span>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="faq__panel" id="faq-1" data-open="false"><div>
+            <p class="faq__answer">It means engineering, procurement, fabrication and commissioning are held within SPEC rather than split across sub-contractors. There is no interface gap between the team that designs a package and the team that builds it, which removes the most common source of schedule slippage and change orders.</p>
+          </div></div>
+        </div>
+
+        <div class="faq__item">
+          <h3>
+            <button class="faq__trigger" aria-expanded="false" aria-controls="faq-2">
+              <span>Do you work on a lump-sum turnkey basis?</span>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="faq__panel" id="faq-2" data-open="false"><div>
+            <p class="faq__answer">Yes. Lump-sum EPCC is a core offering. We take single-point responsibility for engineering, procurement, construction and commissioning against a fixed price and schedule, so delivery risk sits with us rather than with your project team.</p>
+          </div></div>
+        </div>
+
+        <div class="faq__item">
+          <h3>
+            <button class="faq__trigger" aria-expanded="false" aria-controls="faq-3">
+              <span>Which regions do you operate in?</span>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="faq__panel" id="faq-3" data-open="false"><div>
+            <p class="faq__answer">We operate permanent facilities in the United States, the United Arab Emirates, China and Pakistan, and have delivered projects across Iraq, the Kurdistan Region, the Gulf and West Africa.</p>
+          </div></div>
+        </div>
+
+        <div class="faq__item">
+          <h3>
+            <button class="faq__trigger" aria-expanded="false" aria-controls="faq-4">
+              <span>Can you take a project from FEED through to commissioning?</span>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="faq__panel" id="faq-4" data-open="false"><div>
+            <p class="faq__answer">Yes. We deliver the full lifecycle — conceptual studies and FEED, detailed engineering, procurement, fabrication, installation, commissioning and start-up — and continue with spares and technical support once the plant is operating.</p>
+          </div></div>
+        </div>
+
+        <div class="faq__item">
+          <h3>
+            <button class="faq__trigger" aria-expanded="false" aria-controls="faq-5">
+              <span>What are your fabrication capabilities?</span>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="faq__panel" id="faq-5" data-open="false"><div>
+            <p class="faq__answer">Our facilities fabricate pressure vessels, process skids, structural steel and fully dressed modules to ASME and API codes, including insulation and platform works. Modular delivery allows complexes such as a 12,000 BPSD gasoline plant to be built off-site and shipped for assembly.</p>
+          </div></div>
+        </div>
+
+        <div class="faq__item">
+          <h3>
+            <button class="faq__trigger" aria-expanded="false" aria-controls="faq-6">
+              <span>How do you manage HSE on site?</span>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="faq__panel" id="faq-6" data-open="false"><div>
+            <p class="faq__answer">Risk assessment and safety analysis are mandatory at every work site. Hazards are addressed through documented preventive measures and control protocols, supported by certified quality, environmental and occupational health management systems.</p>
+          </div></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ CTA ============================
+       Full-bleed navy close. Deliberately the largest type on the page
+       after the hero — this is the page's single conversion moment.
+       ============================================================= -->
+  <section class="cta" id="contact">
+    <div class="container cta__inner reveal">
+      <p class="label label--amber cta__label">Have a process requirement?</p>
+      <h2 class="cta__title">Let's engineer the solution<span class="dot">.</span></h2>
+      <p class="cta__lead">
+        Send your feed composition, capacity and site constraints. Our
+        engineering team will respond with a technical approach.
+      </p>
+      <div class="cta__actions">
+        <a class="btn btn--primary btn--lg" href="mailto:info@spec-pro.com">Request a Quote</a>
+        <a class="btn btn--ghost-light btn--lg" href="tel:+97144456901">+971 4 445 6901</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="footer">
+  <div class="container">
+
+    <div class="footer__grid">
+
+      <div>
+        <a class="brand brand--inverse" href="/" aria-label="SPEC Oil and Gas Technologies — home">
+          <img class="brand__mark" src="assets/img/spec-flame.svg" alt="">
+          <span class="brand__word">SPEC</span>
+        </a>
+        <p class="footer__tagline">
+          A vertically integrated engineering and fabrication company providing
+          turnkey process solutions to the oil and gas sector.
+        </p>
+      </div>
+
+      <div>
+        <p class="footer__col-title">Company</p>
+        <ul class="footer__links">
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="#news">News</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer__col-title">Capabilities</p>
+        <ul class="footer__links">
+          <li><a href="#equipment">Equipment</a></li>
+          <li><a href="#solutions">Solutions</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#markets">Who We Serve</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer__col-title">Contact</p>
+        <ul class="footer__links">
+          <li><a href="mailto:info@spec-pro.com">info@spec-pro.com</a></li>
+          <li><a href="tel:+97144456901">+971 4 445 6901</a></li>
+          <li><a href="#contact">Enquiry Form</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <p class="meta">&copy; <span id="year">2026</span> SPEC Oil &amp; Gas Technologies — All rights reserved</p>
+      <ul class="meta meta-strip">
+        <li>Engineered for complexity</li>
+        <li>Delivered with precision</li>
+      </ul>
+    </div>
+
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
