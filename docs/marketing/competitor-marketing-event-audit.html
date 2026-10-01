@@ -1,0 +1,1066 @@
+<title>SPEC Competitor Audit</title>
+<meta name="description" content="Competitor marketing and event audit for SPEC Oil &amp; Gas Technologies, October 2026">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: single reading column (wide for tables), sticky section nav, SPEC brand tokens */
+:root {
+  --bg: #FFFFFF; --surface: #EEF2F5; --fg: #081F35; --muted: #5C6B7A; --rule: rgba(8,31,53,.12);
+  --blue: #075FC9; --amber: #FFB000; --amber-wash: #FFF6E5; --blue-wash: #EAF2FD;
+  --hit-bg: #DCEBFC; --hit-fg: #06417F; --weak-bg: #FFF1D1; --weak-fg: #6B4A00; --none-fg: #8A96A2;
+  --f-display: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+  --f-body: "IBM Plex Sans", "Segoe UI", Roboto, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0B1622; --surface: #12212F; --fg: #E6EDF3; --muted: #9AA8B5; --rule: rgba(230,237,243,.14);
+  --blue: #6AA9F5; --amber: #FFB000; --amber-wash: #2A2210; --blue-wash: #10263D;
+  --hit-bg: #12365C; --hit-fg: #CFE4FF; --weak-bg: #3A2E10; --weak-fg: #FFD98A; --none-fg: #6F7E8C; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #0B1622; --surface: #12212F; --fg: #E6EDF3; --muted: #9AA8B5; --rule: rgba(230,237,243,.14);
+  --blue: #6AA9F5; --amber: #FFB000; --amber-wash: #2A2210; --blue-wash: #10263D;
+  --hit-bg: #12365C; --hit-fg: #CFE4FF; --weak-bg: #3A2E10; --weak-fg: #FFD98A; --none-fg: #6F7E8C; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--fg); font: 15px/1.6 var(--f-body); padding-inline: 16px; }
+.wrap { max-width: 1180px; margin: 0 auto; padding-block: 0 64px; }
+header.top { padding-block: 40px 24px; border-bottom: 3px solid var(--fg); display: grid; gap: 12px; }
+.eyebrow { font: 600 12px/1 var(--f-display); letter-spacing: .14em; text-transform: uppercase; color: var(--blue); }
+h1 { font: 800 clamp(28px, 4.4vw, 46px)/1.08 var(--f-display); margin: 0; text-wrap: balance; letter-spacing: -.01em; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px 24px; color: var(--muted); font-size: 13.5px; }
+.meta b { color: var(--fg); font-weight: 600; }
+nav.sec { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); border-bottom: 1px solid var(--rule);
+  display: flex; gap: 4px 18px; overflow-x: auto; padding-block: 10px; white-space: nowrap; scrollbar-width: thin; }
+nav.sec a { font: 600 12.5px/1.4 var(--f-display); color: var(--muted); text-decoration: none; padding-block: 4px; }
+nav.sec a:hover, nav.sec a:focus-visible { color: var(--blue); }
+main { display: grid; gap: 4px; }
+h2 { font: 700 clamp(21px, 2.6vw, 28px)/1.2 var(--f-display); margin: 48px 0 8px; padding-top: 14px; border-top: 1px solid var(--rule); text-wrap: balance; scroll-margin-top: 56px; }
+h3 { font: 700 18px/1.3 var(--f-display); margin: 32px 0 6px; color: var(--fg); text-wrap: balance; scroll-margin-top: 56px; }
+h2 + h3 { margin-top: 16px; }
+p, li { max-width: 78ch; }
+p { margin: 8px 0; }
+ol, ul { padding-left: 22px; margin: 8px 0; }
+li { margin: 4px 0; }
+li::marker { color: var(--blue); font-weight: 600; }
+a { color: var(--blue); text-underline-offset: 2px; word-break: break-word; }
+strong { font-weight: 600; }
+blockquote { margin: 20px 0 0; padding: 14px 18px; background: var(--amber-wash); border-left: 4px solid var(--amber); font-size: 13.5px; }
+blockquote p { max-width: none; margin: 6px 0; }
+hr { display: none; }
+.tw { overflow-x: auto; margin: 14px 0 6px; border: 1px solid var(--rule); }
+table { border-collapse: collapse; width: 100%; font-size: 13.5px; line-height: 1.45; }
+th { font: 700 11.5px/1.3 var(--f-display); text-transform: uppercase; letter-spacing: .06em; text-align: left; background: var(--surface); color: var(--fg); padding: 10px 12px; border-bottom: 2px solid var(--fg); vertical-align: bottom; }
+td { padding: 9px 12px; border-top: 1px solid var(--rule); vertical-align: top; min-width: 120px; }
+td:first-child { font-weight: 500; min-width: 150px; }
+tbody tr:hover td { background: color-mix(in srgb, var(--surface) 55%, transparent); }
+table.matrix { font-size: 12.5px; }
+table.matrix td { min-width: 128px; }
+table.matrix td:first-child { position: sticky; left: 0; background: var(--bg); z-index: 1; box-shadow: 1px 0 0 var(--rule); }
+table.matrix th:first-child { position: sticky; left: 0; z-index: 2; }
+td.c-hit { background: var(--hit-bg); color: var(--hit-fg); }
+td.c-hit strong { font-weight: 700; }
+td.c-hit a, td.c-weak a { color: inherit; }
+td.c-weak { background: var(--weak-bg); color: var(--weak-fg); }
+td.c-part { background: var(--blue-wash); }
+td.c-none, td.c-nc { color: var(--none-fg); }
+td.c-nc { font-style: italic; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 12.5px; color: var(--muted); margin: 10px 0 0; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.sw { width: 14px; height: 14px; border: 1px solid var(--rule); display: inline-block; }
+code { font-family: var(--f-mono); font-size: .9em; }
+footer { margin-top: 48px; padding-top: 16px; border-top: 3px solid var(--fg); color: var(--muted); font-size: 12.5px; }
+@media (max-width: 640px) { body { font-size: 14.5px; } header.top { padding-block: 28px 18px; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+html { scroll-behavior: smooth; }
+</style>
+<div class="wrap">
+<header class="top">
+  <div class="eyebrow">SPEC Oil &amp; Gas Technologies · Marketing</div>
+  <h1>Competitor Marketing &amp; Event Audit</h1>
+  <div class="meta"><span><b>Prepared</b> 1 October 2026</span><span><b>Competitors</b> KBR · Petrofac · Fluor · CPECC · Frames · Jereh · GPS</span><span><b>Window</b> 2021–2026</span><span><b>Baseline</b> SPEC_Events_and_Associations_2026-27_v4.xlsx</span></div>
+</header>
+<nav class="sec" aria-label="Sections"><a href="#key-findings-one-page">Key findings (one page)</a><a href="#a-competitor-summary-table">Competitor summary table</a><a href="#b-competitor-event-matrix">Competitor event matrix</a><a href="#c-individual-competitor-audits">Individual competitor audits</a><a href="#d-spec-recommendations">SPEC recommendations</a><a href="#evidence-register-key-sources">Evidence register (key sources)</a></nav>
+<main>
+<h2 id="key-findings-one-page">Key findings (one page)</h2>
+<ol>
+<li><strong>Only three of the seven competitors run visible, systematic event marketing: Jereh, KBR and, at ADIPEC, Petrofac.</strong> Fluor works through speaker slots and committee seats. CPECC appears only under the CNPC umbrella. GPS and Frames have <strong>no verified event activity in 2021–2026</strong>.</li>
+<li><strong>ADIPEC is the one event where the competitors cluster.</strong> Five of seven have evidence there (KBR, Petrofac, Fluor, Jereh, and CPECC via CNPC). <strong>Gastech</strong> is second (KBR, Fluor and Jereh verified, GPS claimed). No other event on SPEC's list has more than one of the seven verified.</li>
+<li><strong>Events are used for different jobs.</strong> Jereh uses ADIPEC week to <em>sign deals</em> (ADNOC USD 920m award 2024; ADNOC Drilling localisation agreement 2025). KBR and Fluor use technical programmes and committee seats for <em>technical authority</em>. Petrofac uses executive speaking slots to <em>protect its ADNOC relationship</em>, even through administration in 2025. CNPC buys <em>headline partnership</em> status for government-level relationships.</li>
+<li><strong>Business context has reshaped the competitive field:</strong><ul>
+<li><strong>Frames:</strong> its oil &amp; gas line is in run-off under Plug Power. Plug's 2025 10-Qs report "no new contractual commitments".</li>
+<li><strong>Petrofac:</strong> the group is in administration. The E&amp;C business was sold as <em>Petrofac Emirates</em> in June 2026.</li>
+<li><strong>KBR:</strong> it is splitting off its government business. "KBR" becomes a pure energy-technology brand from January 2027.</li>
+<li><strong>Jereh:</strong> it has opened a manufacturing hub <strong>in JAFZA</strong>, in SPEC's own free zone, and markets it as Middle East localisation.</li>
+</ul>
+</li>
+<li><strong>GPS, SPEC's closest peer, is almost invisible in public marketing.</strong> It has strong numeric case studies but no verified events, no indexed press releases for 2021–26 and no local-content messaging. Its marquee ANOH 300 MMSCFD plant in Nigeria reached first gas in January 2026, and GPS has not visibly publicised it.</li>
+<li><strong>SPEC's own gap is recency, not capability.</strong> The latest item in SPEC's website news is dated <strong>January 2022</strong>: SPEC's ADIPEC 2021 showing on the US Pavilion. SPEC's references (Kirkuk 12,000 BPD, Gambat 60 MMSCFD, West Qurna-1, Nigeria LPG FEED) are stronger than GPS's public story, but they are not being marketed.</li>
+</ol>
+<hr />
+<h2 id="a-competitor-summary-table">A. Competitor summary table</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Company</th>
+<th>Type</th>
+<th>Main market focus</th>
+<th>Marketing strength</th>
+<th>Main event focus</th>
+<th>SPEC lesson</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>KBR</strong></td>
+<td>Technology licensor + engineering consultant (Sustainable Technology Solutions)</td>
+<td>Ammonia/H₂, refining tech, Iraq (Majnoon EPCM, GGIP Ratawi), Aramco</td>
+<td>Named technology portfolio; webinar to paper to booth-talk content loop</td>
+<td>ADIPEC (booth on US Pavilion 2024; speakers 2025–26), Gastech (2023–26), LNG2026</td>
+<td>Publish an "at our stand" talk schedule; put engineers on technical programmes</td>
+</tr>
+<tr>
+<td><strong>Petrofac</strong></td>
+<td>EPC (now <em>Petrofac Emirates</em>, under new owners)</td>
+<td>ADNOC gas and brownfield EPC (Habshan, CCUS)</td>
+<td>ICV/Emiratisation storytelling with hard numbers</td>
+<td>ADIPEC only (executive speakers 2023, 2025)</td>
+<td>An "ICV in numbers" page; contract → local-people story loop</td>
+</tr>
+<tr>
+<td><strong>Fluor</strong></td>
+<td>Large EPC/EPCM/PMC</td>
+<td>LNG (LNG Canada), Aramco long-term agreement (2026); O&amp;G now shares airtime with nuclear and mining</td>
+<td>Senior process experts on committees and stages</td>
+<td>ADIPEC Downstream Technical Committee (2024–26), GPA Europe Gold Sponsor 2026</td>
+<td>Win a committee seat; pair a niche sponsorship with a paper</td>
+</tr>
+<tr>
+<td><strong>CPECC</strong></td>
+<td>State-backed EPC (CNPC)</td>
+<td>ADNOC Onshore South East (&gt;USD 2.5bn), Aramco Jafurah, Iraq</td>
+<td>Wins on scale and price; borrows the CNPC halo</td>
+<td>ADIPEC via CNPC (Partner 2025–26); Iraq shows via CNPC</td>
+<td>Use a pavilion or partner stand; target CPECC's packages as a sub-supplier</td>
+</tr>
+<tr>
+<td><strong>Frames</strong></td>
+<td>Process equipment / HIPPS (Plug Power subsidiary)</td>
+<td>O&amp;G line in run-off since 2025; hydrogen focus</td>
+<td>Historically: one hard credential (FSMS Level 5), tech-tagged news</td>
+<td>No 2021–26 event evidence (ADIPEC pre-2021)</td>
+<td>Tag every news item by technology; lead with one credential</td>
+</tr>
+<tr>
+<td><strong>Jereh</strong></td>
+<td>Equipment manufacturer + gas EPC</td>
+<td>UAE, Bahrain, Iraq, Kuwait, Pakistan, Algeria, Central Asia, US Permian</td>
+<td>Show-driven PR machine; deal signings timed to ADIPEC; multilingual releases</td>
+<td>ADIPEC every year 2022–25; cippe 2023–25; Gastech 2024; OTC 2022</td>
+<td>One show → one bilingual release; hold back a signing for ADIPEC week; host an in-country seminar</td>
+</tr>
+<tr>
+<td><strong>GPS</strong></td>
+<td>Modular process EPC (Al Jaber Group; Dubai, Lagos, KL, Singapore)</td>
+<td>Nigeria (ANOH), GCC, SE Asia; offshore/MOPU</td>
+<td>Technology × project case studies with capacities</td>
+<td>None verified (Gastech 2026 claimed, not verified)</td>
+<td>Copy its case-study grid; beat it on milestone news and local content</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="b-competitor-event-matrix">B. Competitor event matrix</h2>
+<p><strong>Legend:</strong> E = Exhibitor · S = Sponsor/Partner · Sp = Speaker · C = Programme committee/governing body · M = Multiple · — = No evidence found · n/c = Not checked · <em>(wb)</em> = from SPEC's workbook, not re-verified · <em>(weak)</em> = LinkedIn/third-party only</p>
+<div class="legend"><span><i class="sw" style="background:var(--hit-bg)"></i>Verified participation</span><span><i class="sw" style="background:var(--weak-bg)"></i>Workbook claim or weak source only</span><span><i class="sw" style="background:var(--blue-wash)"></i>Partial or indirect</span><span style="color:var(--none-fg)">— No evidence found</span><span style="color:var(--none-fg);font-style:italic">n/c Not checked</span></div>
+<h3>B1. Events on SPEC's list</h3>
+<div class="tw"><table class="matrix">
+<thead>
+<tr>
+<th>Event</th>
+<th>KBR</th>
+<th>Petrofac</th>
+<th>Fluor</th>
+<th>CPECC</th>
+<th>Frames</th>
+<th>Jereh</th>
+<th>GPS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ADIPEC</strong> (Abu Dhabi)</td>
+<td class="c-hit"><strong>M</strong>: E 2024 (US Pavilion); Sp 2025; Sp 2026 (CEO); E 2026 <em>(wb)</em></td>
+<td class="c-hit"><strong>M</strong>: Sp 2023 (CEO, medium), Sp 2025 (COO); E 2022/24/26 <em>(wb)</em></td>
+<td class="c-hit"><strong>M</strong>: Sp + C 2025; C 2026; 2023–24 <em>(wb, medium)</em></td>
+<td class="c-hit"><strong>S via CNPC</strong>: Partner 2025, 2026; CNPC E 2024; own name 2025 <em>(weak)</em></td>
+<td class="c-none">— (pre-2021 only)</td>
+<td class="c-hit"><strong>E</strong> 2022, 2023, 2024, 2025 (+ deals 2024, 2025); 2026 <em>(wb)</em></td>
+<td class="c-none">—</td>
+</tr>
+<tr>
+<td><strong>Gastech</strong></td>
+<td class="c-hit"><strong>M</strong>: 2023, E 2024, Sp 2025 <em>(weak)</em>, C 2026</td>
+<td class="c-none">—</td>
+<td class="c-hit"><strong>Sp</strong> (LNG, year unclear); M 2026 <em>(wb)</em></td>
+<td class="c-nc">n/c</td>
+<td class="c-none">—</td>
+<td class="c-hit"><strong>E</strong> 2024; 2026 <em>(wb, weak)</em></td>
+<td class="c-weak">E 2026 <em>(wb; not verified)</em></td>
+</tr>
+<tr>
+<td><strong>OTC</strong> (Houston)</td>
+<td class="c-none">—</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-none">—</td>
+<td class="c-hit"><strong>E</strong> 2022</td>
+<td class="c-none">—</td>
+</tr>
+<tr>
+<td><strong>WPC Energy Congress</strong></td>
+<td class="c-none">—</td>
+<td class="c-none">—</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-none">—</td>
+<td class="c-nc">n/c</td>
+</tr>
+<tr>
+<td><strong>World Gas Conference</strong></td>
+<td class="c-none">—</td>
+<td class="c-nc">n/c</td>
+<td class="c-none">—</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+</tr>
+<tr>
+<td><strong>cippe</strong> (Beijing)</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-hit"><strong>E</strong> 2023, 2024, 2025</td>
+<td class="c-nc">n/c</td>
+</tr>
+<tr>
+<td><strong>Make it in the Emirates</strong></td>
+<td class="c-none">—</td>
+<td class="c-weak">Attendee 2026 <em>(weak)</em></td>
+<td class="c-nc">n/c</td>
+<td class="c-none">— (staff invite only)</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-none">—</td>
+</tr>
+<tr>
+<td><strong>iktva Forum</strong></td>
+<td class="c-part">Aramco localisation MoU (undated, not in window)</td>
+<td class="c-none">—</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-none">—</td>
+<td class="c-none">—</td>
+</tr>
+<tr>
+<td><strong>OPES</strong> (Oman)</td>
+<td class="c-nc">n/c</td>
+<td class="c-none">—</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-none">—</td>
+<td class="c-none">—</td>
+</tr>
+<tr>
+<td><strong>Iraq Expo OGEP</strong> (Basra)</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-none">— (pre-2021 panel)</td>
+<td class="c-none">—</td>
+</tr>
+<tr>
+<td><strong>MEOS GEO</strong></td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-none">—</td>
+<td class="c-nc">n/c</td>
+</tr>
+<tr>
+<td><strong>EGYPES</strong></td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-none">—</td>
+<td class="c-nc">n/c</td>
+</tr>
+<tr>
+<td><strong>NOG Energy Week</strong></td>
+<td class="c-none">—</td>
+<td class="c-none">—</td>
+<td class="c-none">—</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-weak">M 2024 <em>(wb; not confirmed)</em></td>
+<td class="c-none">—</td>
+</tr>
+<tr>
+<td><strong>POGEE</strong> (Pakistan)</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-none">— (runs own Pakistan seminar)</td>
+<td class="c-nc">n/c</td>
+</tr>
+<tr>
+<td><strong>GPA Europe</strong></td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-hit"><strong>S + Sp</strong> 2026 (Gold, 2 papers); S 2023 <em>(wb)</em></td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-none">—</td>
+<td class="c-nc">n/c</td>
+</tr>
+<tr>
+<td><strong>GPA Midstream / Laurance Reid</strong></td>
+<td class="c-none">—</td>
+<td class="c-nc">n/c</td>
+<td class="c-none">— (1 search)</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-none">—</td>
+<td class="c-nc">n/c</td>
+</tr>
+<tr>
+<td><strong>SPE Offshore Europe</strong></td>
+<td class="c-nc">n/c</td>
+<td class="c-weak">2023 <em>(weak)</em></td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-none">—</td>
+<td class="c-none">— (last 2015)</td>
+<td class="c-nc">n/c</td>
+</tr>
+<tr>
+<td><strong>ONS</strong></td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-none">—</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+</tr>
+<tr>
+<td><strong>ACHEMA / ACHEMA ME</strong></td>
+<td class="c-none">—</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+</tr>
+<tr>
+<td><strong>Global Energy Show Canada / Permian Basin</strong></td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-none">—</td>
+<td class="c-nc">n/c</td>
+</tr>
+<tr>
+<td><strong>Baku Energy Week / Caspian</strong></td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-none">—</td>
+<td class="c-nc">n/c</td>
+</tr>
+<tr>
+<td><strong>Libya Energy Summit</strong></td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-nc">n/c</td>
+<td class="c-none">—</td>
+<td class="c-nc">n/c</td>
+</tr>
+<tr>
+<td><strong>ME Water Week (Produced Water), MEScon, CRU Sulphur, PWS, ASME PVP, TPS, OMC, NIES, PNC, NAICE, NOGOF, OGPO Lahore, WGC 2028</strong></td>
+<td class="c-none">No evidence found or not checked for any of the seven</td>
+<td class="c-blank"></td>
+<td class="c-blank"></td>
+<td class="c-blank"></td>
+<td class="c-blank"></td>
+<td class="c-blank"></td>
+<td class="c-blank"></td>
+</tr>
+</tbody>
+</table></div>
+<h3>B2. Relevant events NOT on SPEC's list</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Event</th>
+<th>Who</th>
+<th>Evidence level</th>
+<th>Relevance to SPEC</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Iraq International Oil &amp; Gas Exhibition (Baghdad)</strong></td>
+<td>CNPC, 4 consecutive years to Sep 2026 (CPECC not named)</td>
+<td>STRONG (Xinhua)</td>
+<td><strong>High.</strong> Iraq is SPEC's strongest reference market. Compare with Basra OGEP.</td>
+</tr>
+<tr>
+<td><strong>LNG2026 (Doha), triennial</strong></td>
+<td>KBR speaker</td>
+<td>STRONG</td>
+<td>Low until LNG2029</td>
+</tr>
+<tr>
+<td><strong>NEFTEGAZ (Moscow)</strong></td>
+<td>Jereh: thematic partner 2023, exhibitor 2024</td>
+<td>MEDIUM</td>
+<td>None (sanctions exposure)</td>
+</tr>
+<tr>
+<td><strong>SPE HFTC, POWERGEN, NAEPEC, ESIE</strong></td>
+<td>Jereh, one-offs 2023–26</td>
+<td>STRONG</td>
+<td>None (frac/power)</td>
+</tr>
+<tr>
+<td><strong>Jereh's own seminars</strong> (Pakistan Gas Technology Seminar 2024; Yantai Gas Synergy Summit 2024)</td>
+<td>Jereh as host</td>
+<td>STRONG</td>
+<td><strong>High as a format</strong></td>
+</tr>
+<tr>
+<td><strong>AIChE Spring Meeting</strong></td>
+<td>Fluor, distillation sponsor 2025</td>
+<td>STRONG</td>
+<td>Low</td>
+</tr>
+<tr>
+<td><strong>Global Offshore Wind</strong></td>
+<td>Petrofac, exhibitor 2023</td>
+<td>STRONG</td>
+<td>None</td>
+</tr>
+</tbody>
+</table></div>
+<h3>B3. What the matrix tells us</h3>
+<ul>
+<li><strong>ADIPEC is the only true cluster point</strong> (5 of 7). The wider benchmark in SPEC's workbook agrees: 56 competitors of all types at ADIPEC, then Gastech (30), NOG (19), OTC (18) and EGYPES (15).</li>
+<li><strong>The strongest marketers in this group exhibit at very few shows but use them hard.</strong> Jereh does ADIPEC and cippe every year and treats everything else as a one-off. KBR does ADIPEC and Gastech. Neither runs a wide calendar of regional shows.</li>
+<li><strong>Technical gas-processing conferences are almost empty of these seven.</strong> The only verified cases are Fluor at GPA Europe and KBR/Fluor on ADIPEC technical programmes. SPEC can get technical authority there cheaply, without competing against big budgets.</li>
+<li><strong>National shows in SPEC's growth markets (Iraq, Nigeria, Pakistan) are not contested by the seven under their own names.</strong> CNPC is in Baghdad. Jereh prefers its own Pakistan seminar. GPS has a Lagos office but no visible NOG presence.</li>
+</ul>
+<hr />
+<h2 id="c-individual-competitor-audits">C. Individual competitor audits</h2>
+<h3>1. KBR</h3>
+<p><strong>Positioning.</strong> Since September 2025 KBR has been separating its government business (to be named <em>Trinzic</em>, target 4 Jan 2027). The energy side, <em>Sustainable Technology Solutions</em>, keeps the KBR name.</p>
+<ul>
+<li><strong>What it sells:</strong> licensed, trademarked processes: Purifier/K-GreeN ammonia, H2ACT ammonia cracking, K-SAAT alkylation, K-PRO PDH, PureSAF. Basic engineering, catalysts and consulting sit around these.</li>
+<li><strong>2025–26 news flow:</strong> mostly technology selections (Indorama 10-year catalyst deal including Nigeria, Pampa Energía, Hanwha H2ACT ×2). It also has Iraq engineering services: Majnoon EPCM renewal (Jul 2025), Ratawi associated gas under GGIP (Nov 2025) and Basra–Haditha pipeline consultancy (Jul 2026).</li>
+<li><strong>Relation to SPEC:</strong> a licensor and partner-type competitor, not a fabricator. The overlap is gas-processing FEED and owner's-engineer roles in Iraq.</li>
+</ul>
+<p><strong>Marketing system.</strong></p>
+<ol>
+<li>Technology win → Business Wire release</li>
+<li>Trade-media pickup (Hydrocarbon Processing, DigitalRefining)</li>
+<li>Webinar on the same technology (Foleon hub)</li>
+<li>The product owner speaks at ADIPEC, Gastech or LNG2026</li>
+<li>The same topics run as in-booth talks, from a published schedule PDF</li>
+<li>Everything is archived in an annual <em>Technical Journal</em> (Aug 2025)</li>
+</ol>
+<p>Each licensed process has its own page.</p>
+<p><strong>Main events.</strong></p>
+<ul>
+<li><strong>ADIPEC:</strong> exhibitor 2024 on the <strong>US Pavilion</strong> (Booth 7251), with a downloadable talk schedule. Three technical-programme speakers in 2025. CEO Stuart Bradie on the 2026 strategic programme.</li>
+<li><strong>Gastech:</strong> 2023–26, with a Governing Body seat in 2026.</li>
+<li><strong>LNG2026 Doha:</strong> speaker.</li>
+<li><strong>No evidence found:</strong> OTC, WPC, WGC, CERAWeek, AFPM, ACHEMA, NOG.</li>
+</ul>
+<p><strong>Strong points.</strong></p>
+<ul>
+<li>Named, searchable technologies.</li>
+<li>A disciplined event playbook: booth number and talk schedule published in advance.</li>
+<li>Governance seats.</li>
+<li>One topic reused across release, webinar, paper and talk.</li>
+<li>Steady Iraq and Saudi credibility in news flow.</li>
+</ul>
+<p><strong>Weak / missing areas.</strong></p>
+<ul>
+<li><strong>Fragmented brand during the spin-off:</strong> kbr.com mixes defence content (e.g. UK Armed Forces Day) with energy content in one index.</li>
+<li><strong>Messy web hygiene:</strong> many indexed URLs are CMS nodes or paginated search pages, and the current ADIPEC page is undated.</li>
+<li><strong>Content spread over three domains:</strong> kbr.com, kbr.foleon.com and investors.kbr.com.</li>
+<li><strong>No presence at regional shows</strong> in markets where it works (Iraq, Nigeria, Angola).</li>
+</ul>
+<p><strong>What SPEC can adopt.</strong></p>
+<ol>
+<li><strong>An "at our stand" talk schedule.</strong> A one-page PDF with 4–6 fifteen-minute engineer talks: Kirkuk modular gasoline complex, Gambat modular EPCC, glycol vs mol-sieve selection. Post it on LinkedIn a week before the show.</li>
+<li><strong>Exhibit on the US Pavilion again.</strong> SPEC used it at ADIPEC 2021, as KBR did in 2024. It is cheaper than a standalone stand and fits SPEC's US facility.</li>
+<li><strong>An annual "SPEC Technical Notes" PDF.</strong> Compile the year's papers, posts and case notes into one leave-behind for sales.</li>
+</ol>
+<hr />
+<h3>2. Petrofac</h3>
+<p><strong>Positioning.</strong> Between 2022 and 2024 Petrofac sold itself as a full-lifecycle company ("design, build, manage, maintain") across O&amp;G, refining and "new energies": the TenneT offshore-wind framework (~€13bn) and the ADNOC Gas Habshan CCUS award (USD 615m, 2023).</p>
+<ul>
+<li><strong>2025–26:</strong> shares suspended (May 2025); restructuring sanction overturned (Jul 2025); TenneT termination; administration (27 Oct 2025).</li>
+<li><strong>Asset Solutions:</strong> sold to CB&amp;I, completed 9 Apr 2026.</li>
+<li><strong>E&amp;C business:</strong> sold as <strong>Petrofac Emirates</strong> to a Mason Capital / Pearlstone consortium on 1 Jun 2026.</li>
+<li><strong>What competes today:</strong> an ADNOC-anchored UAE gas and brownfield EPC contractor (Habshan compression USD 330m, Jan 2025).</li>
+</ul>
+<p><strong>Marketing system.</strong></p>
+<ul>
+<li><strong>Website:</strong> case studies ("Our work"), a "Stories and opinion" thought-leadership stream, a download centre and a "Meet us" hub with a page per event.</li>
+<li><strong>The loop:</strong><ol>
+<li>ADNOC award → newsroom release</li>
+<li>CEO interview in the ADIPEC studio</li>
+<li>LinkedIn</li>
+<li>A human ICV story (Emirati hires on the same project)</li>
+<li>MOHRE/ADNOC recognition story</li>
+</ol>
+</li>
+<li><strong>Local content proof:</strong> an "ICV in numbers" page (USD 4.6bn+ with UAE suppliers; Oman USD 3.6bn+).</li>
+</ul>
+<p><strong>Main events.</strong></p>
+<ul>
+<li><strong>ADIPEC is the single home event.</strong> CEO studio interview 2023 (medium). COO Elie Lahoud on the 2025 Decarbonisation programme, a week after administration (STRONG). Stand years 2022/2024/2026 come from the workbook and were not re-verified.</li>
+<li><strong>Make it in the Emirates 2026:</strong> ADNOC supplier session (weak).</li>
+<li><strong>Global Offshore Wind 2023:</strong> exhibitor.</li>
+<li><strong>No evidence found:</strong> Gastech, iktva, OPES, NOG, IPTC, WPC.</li>
+</ul>
+<p><strong>Strong points.</strong></p>
+<ul>
+<li>The best local-content storytelling in the group: numbers tied to named ADNOC projects.</li>
+<li>Executive visibility at ADIPEC sustained even through distress.</li>
+<li>Clear website structure.</li>
+</ul>
+<p><strong>Weak / missing areas.</strong></p>
+<ul>
+<li><strong>Brand split three ways:</strong> Petrofac Emirates, CB&amp;I Asset Solutions, and a group in administration.</li>
+<li><strong>Newsroom now dominated by court and CVA notices.</strong></li>
+<li><strong>Stale event hub:</strong> the latest event page is from 2023.</li>
+<li><strong>Collapsed energy-transition story.</strong></li>
+<li><strong>No Saudi (iktva) or Nigerian local-content marketing found.</strong></li>
+</ul>
+<p><strong>What SPEC can adopt.</strong></p>
+<ol>
+<li><strong>An "ICV in numbers" page.</strong> JAFZA fabrication man-hours, UAE/Pakistan/Iraq/Nigeria local spend, national hires and local vendors. Link it from every proposal and stand graphic.</li>
+<li><strong>A contract → people story loop.</strong> Every award is followed 3–6 weeks later by a post on the local engineers and fabricators working on it.</li>
+<li><strong>A dated landing page per event</strong> (stand number, talks, "book a meeting" form), archived after the show. Petrofac stopped doing this after 2023, which is the lesson.</li>
+</ol>
+<hr />
+<h3>3. Fluor (including the Fluor Daniel legacy name)</h3>
+<p><strong>Positioning.</strong> A large EPC/EPCM and programme-management contractor in three segments: Urban, Energy and Mission Solutions.</p>
+<ul>
+<li><strong>2026 project news:</strong> about 3 of 7 releases are O&amp;G/LNG (LNG Canada Phase 2, USD 7.5bn share; America First Refining FEED; <strong>Aramco long-term agreement, 7 Jul 2026</strong>). The rest are nuclear (Centrus, X-energy) and mining (Anglo American).</li>
+<li><strong>Divestments:</strong> Stork fully sold (Middle East unit Dec 2024). NuScale stake monetised in 2026.</li>
+<li><strong>Energy Solutions</strong> posted a ~USD 414m segment loss (Santos charge).</li>
+<li><strong>"Fluor Daniel"</strong> survives only as a legal entity name (Fluor Daniel India staff appear on ADIPEC speaker pages).</li>
+</ul>
+<p><strong>Marketing system.</strong></p>
+<ol>
+<li>A process expert writes a paper</li>
+<li>Fluor sponsors a niche technical conference (GPA Europe, AIChE) and presents there</li>
+<li>The speaker's bio on the event site builds personal authority</li>
+<li>Contract award → newsroom (Q4 IR platform) → Business Wire → trade media</li>
+<li>A project page on fluor.com</li>
+<li>Brochures served from a tracked marketing-automation subdomain (a.fluor.com)</li>
+</ol>
+<p><strong>Main events.</strong></p>
+<ul>
+<li><strong>ADIPEC Downstream Technical Committee:</strong> Fred Baars, 2024–2026 (2025 and 2026 STRONG).</li>
+<li><strong>ADIPEC 2025 speakers:</strong> Amsterdam process directors and Fluor Daniel India.</li>
+<li><strong>GPA Europe 2026 (Bergen):</strong> Gold Sponsor with two Fluor speakers.</li>
+<li><strong>Gastech:</strong> LNG speakers (year unclear); 2026 per the workbook.</li>
+<li><strong>AIChE Spring 2025:</strong> sponsor.</li>
+<li><strong>No booth found at any event.</strong></li>
+</ul>
+<p><strong>Strong points.</strong></p>
+<ul>
+<li>Cheap, durable influence through committee seats.</li>
+<li>High visibility per dollar with gas-processing engineers (Gold sponsor plus papers).</li>
+<li>Steady release cadence with very strong reference stories.</li>
+</ul>
+<p><strong>Weak / missing areas.</strong></p>
+<ul>
+<li><strong>Diluted O&amp;G message:</strong> nuclear and mining dominate 2026 airtime.</li>
+<li><strong>Gulf references read as old:</strong> apart from the Aramco agreement, those found are pre-2021 (KOC PMC, Al-Zour, Al-Karaana).</li>
+<li><strong>No Gulf operations brand</strong> after selling Stork.</li>
+<li><strong>No Nigeria or Pakistan activity found.</strong></li>
+</ul>
+<p><strong>What SPEC can adopt.</strong></p>
+<ol>
+<li><strong>Nominate one senior process engineer</strong> for the GPA GCC Chapter or ADIPEC technical committee. It costs nothing and creates a recurring presence.</li>
+<li><strong>Pair one mid-tier sponsorship with one paper</strong> at a niche gas-processing event (GPA GCC conference or MEScon), instead of a second large booth.</li>
+<li><strong>One project page per reference</strong> (client, location, capacity, scope, photo), with a gated 2-page PDF case sheet to capture leads.</li>
+</ol>
+<hr />
+<h3>4. CPECC (China Petroleum Engineering &amp; Construction Corp., CNPC)</h3>
+<p><strong>Positioning.</strong> CNPC's main EPC arm, with its listed parent CPE (SSE 600339) and regional headquarters in <strong>Abu Dhabi</strong>.</p>
+<ul>
+<li><strong>What the market sees:</strong> contract wins, not marketing.<ul>
+<li>ADNOC Onshore South East: on-plot ~USD 1.5bn (Dec 2024) and off-plot &gt;USD 1bn (Mar 2025), with subcontract awards active in 2026.</li>
+<li>Frontrunner for Aramco Jafurah phase-5 compression (3 × 200 MMcfd).</li>
+<li>Iraq: Halfaya gas processing, West Qurna-1 (some may predate 2021).</li>
+</ul>
+</li>
+<li><strong>Brand confusion:</strong> trade media often credit sister-company wins (CPP, Huanqiu) to "CPECC". Example: the USD 2.5bn Basra seawater pipeline (Aug 2025) went to CPP.</li>
+</ul>
+<p><strong>Marketing system.</strong></p>
+<ol>
+<li>NOC award</li>
+<li>Stock-exchange filing by CPE</li>
+<li>Chinese state media</li>
+<li>English trade media (MEED, Upstream, Iraq Business News)</li>
+<li>Employee LinkedIn posts</li>
+</ol>
+<p>No visible English company LinkedIn feed, thought leadership or ICV/iktva metrics were found.</p>
+<p><strong>Main events.</strong></p>
+<ul>
+<li><strong>Only under the CNPC brand:</strong> CNPC is official <strong>ADIPEC Partner in 2025 and 2026</strong> (STRONG). CNPC exhibited at ADIPEC 2024 (medium) and at the <strong>Baghdad Iraq International Oil &amp; Gas Exhibition</strong> for 4 years in a row to Sep 2026 (STRONG).</li>
+<li><strong>CPECC under its own name:</strong> weak signals only.</li>
+<li><strong>Not checked:</strong> Gastech, iktva, cippe, WPC 2026, WGC 2025, OPES, Basra OGEP, NOG.</li>
+</ul>
+<p><strong>Strong points.</strong></p>
+<ul>
+<li>The largest live Gulf gas backlog of the seven with exactly SPEC's target NOCs.</li>
+<li>A free halo from CNPC's top-tier partnership.</li>
+<li>A permanent Abu Dhabi base for ICV scoring.</li>
+</ul>
+<p><strong>Weak / missing areas.</strong></p>
+<ul>
+<li><strong>Almost no owned English marketing.</strong></li>
+<li><strong>Brand muddled with sister companies.</strong></li>
+<li><strong>Event presence hidden inside CNPC.</strong></li>
+</ul>
+<p><strong>What SPEC can adopt.</strong></p>
+<ol>
+<li><strong>Show up under a bigger umbrella.</strong> CPECC appears under CNPC; SPEC can do the same through the US or UAE pavilion, or a client or partner stand, instead of a standalone booth.</li>
+<li><strong>Turn CPECC into a target account.</strong> Chinese EPCs on ADNOC and Aramco projects buy modular packages and need ICV content. Build a short English/Chinese package catalogue (amine, dehydration, NGL, PWT) that stresses JAFZA fabrication, and request meetings around ADIPEC.</li>
+</ol>
+<hr />
+<h3>5. Frames (Frames Group, a Plug Power company)</h3>
+<p><strong>Positioning.</strong> Historically an engineered-solutions specialist: separation, gas treatment, flow control and <strong>HIPPS</strong>. Its signature credential was "first system integrator with a Functional Safety Management System certified at Maturity Level 5". It had an Abu Dhabi office from 2006 and Dubai from 2016 (ADNOC group clients).</p>
+<ul>
+<li><strong>Acquired by Plug Power</strong> in December 2021 (€85m + €30m earn-out).</li>
+<li><strong>Oil &amp; gas line in run-off:</strong> Plug's 2025 10-Qs say O&amp;G equipment sales are "not expected to continue beyond current commitments" and that there are "no new contractual commitments" (STRONG source, read via snippet).</li>
+<li><strong>Shrinking footprint:</strong> CO₂-capture and biogas technologies reportedly sold (weak). Headcount ~154 against ~300 at acquisition (weak).</li>
+</ul>
+<p><strong>Marketing system (historic).</strong></p>
+<ol>
+<li>Contract award</li>
+<li>News post tagged by technology (/tag/hipps, /tag/fpso)</li>
+<li>Pickup in offshore trade media</li>
+<li>Regional office announcement</li>
+<li>ADIPEC product showcase</li>
+</ol>
+<p>The newsroom's latest item is dated <strong>10 Dec 2021</strong>.</p>
+<p><strong>Main events.</strong> No evidence for 2021–2026 at ADIPEC, OTC, Gastech, ONS, Offshore Europe, Offshore Energy Amsterdam or KIOGE. OPES, NOG, GPA Europe and iktva were not checked. Any later appearance would probably be under the Plug Power brand.</p>
+<p><strong>Strong points (historic).</strong></p>
+<ul>
+<li>One hard credential, repeated everywhere.</li>
+<li>Technology-tagged news that builds search presence.</li>
+<li>Disciplined trade-media placement.</li>
+<li>Early GCC local presence.</li>
+</ul>
+<p><strong>Weak / missing areas.</strong></p>
+<ul>
+<li><strong>Brand subordinated to Plug Power.</strong></li>
+<li><strong>Frozen newsroom.</strong></li>
+<li><strong>No 2021–26 events or local-content messaging.</strong></li>
+</ul>
+<p><strong>What SPEC can adopt.</strong></p>
+<ol>
+<li><strong>Pick one hard credential and repeat it everywhere.</strong> For example ASME U/U2 stamps plus "fabricated in JAFZA since …", on every case study, post and stand panel.</li>
+<li><strong>Tag every news item by technology</strong> (amine, dehydration, NGL/LPG, produced water, stabilisation) so each post feeds a technology hub page.</li>
+<li><strong>Opportunity (an inference, not verified):</strong> Frames' GCC installed base may need a new package supplier. Run a targeted brownfield/debottlenecking outreach to ADNOC group operators.</li>
+</ol>
+<hr />
+<h3>6. Jereh Group</h3>
+<p><strong>Positioning.</strong> An "AI-driven, low-carbon" provider of equipment, EPC and services. The show theme changes every year: "Powering Energy That Thinks" at ADIPEC 2025.</p>
+<ul>
+<li><strong>Front-of-stand products:</strong> e-frac / AI•R FRAC, coiled tubing, Power2Go turbines, an inspection robot.</li>
+<li><strong>The gas business behind it:</strong> compression and processing EPC, sold on scale claims (1,700 MMSCFD processing; &gt;3,500 MMscfd LNG). Gulf wins:<ul>
+<li><strong>Bapco Upstream:</strong> USD 288m EPCC for gas compressor stations (Sep 2024). Jereh calls itself "the only Chinese company to prequalify".</li>
+<li><strong>ADNOC Onshore:</strong> up to USD 920m for well digitalisation (&gt;80% ICV).</li>
+<li><strong>Mansuriya gas field, Iraq:</strong> development contract (Oct 2024).</li>
+</ul>
+</li>
+<li><strong>Localisation story:</strong> a <strong>JAFZA manufacturing hub</strong> plus the ADNOC Drilling localisation agreement (2025).</li>
+<li><strong>Scale:</strong> 2025 revenue RMB 16.2bn (+21.5%). A secondary source (weak) puts overseas sales at about 48%.</li>
+</ul>
+<p><strong>Marketing system.</strong> The most complete system of the seven.</p>
+<ol>
+<li>Product launch at <strong>cippe</strong></li>
+<li>Regional relaunch at <strong>ADIPEC</strong> with a new theme</li>
+<li>A <strong>contract or MoU signed during show week</strong></li>
+<li><strong>One PR Newswire release per show</strong>, often multilingual (English, Arabic, German, Spanish and others)</li>
+<li>Syndication to Zawya and Yahoo</li>
+<li>Repost on the newsroom and LinkedIn (~44k followers)</li>
+</ol>
+<p>Supporting channels:</p>
+<ul>
+<li><strong>Paid media:</strong> sponsored Upstream article at ADIPEC 2024, republished as an "Upstream Report".</li>
+<li><strong>Credentials:</strong> ENR Top 250 International Contractors ranking.</li>
+<li><strong>Own in-country events:</strong> a Pakistan Gas Technology Seminar with Ariel and Waukesha speakers.</li>
+</ul>
+<p><strong>Main events.</strong></p>
+<ul>
+<li><strong>ADIPEC:</strong> exhibitor every year 2022–2025 (STRONG), 2026 per the workbook.</li>
+<li><strong>cippe:</strong> 2023–25.</li>
+<li><strong>Gastech:</strong> 2024.</li>
+<li><strong>OTC:</strong> 2022.</li>
+<li><strong>One-offs:</strong> HFTC, POWERGEN, NAEPEC 2023.</li>
+<li><strong>NEFTEGAZ:</strong> partner 2023, exhibitor 2024.</li>
+<li><strong>No evidence found:</strong> MEOS, EGYPES, iktva, OPES, POGEE, Iraq OGEP (2021–26), WPC 2026, GPA, LRGCC. NOG 2024 (in the workbook) could not be confirmed.</li>
+</ul>
+<p><strong>Strong points.</strong></p>
+<ul>
+<li>Consistent ADIPEC presence with VIP stand visits.</li>
+<li>Converts show weeks into contract headlines.</li>
+<li>Multilingual (including Arabic) distribution.</li>
+<li>Hard numbers in every claim.</li>
+<li>A credible localisation narrative.</li>
+<li>Low-cost own seminars in priority gas markets.</li>
+</ul>
+<p><strong>Weak / missing areas.</strong></p>
+<ul>
+<li><strong>Scattered web estate:</strong> jereh-pe, jereh-nag, jereh-power, americanjereh and a legacy es.jereh.com; 2016 brochures still hosted; duplicate newsroom URL patterns.</li>
+<li><strong>Gas story buried at shows:</strong> frac and AI hardware dominate.</li>
+<li><strong>No technical papers or GPA presence.</strong></li>
+<li><strong>References are lists, not case studies.</strong></li>
+</ul>
+<p><strong>What SPEC can adopt.</strong></p>
+<ol>
+<li><strong>One show = one release.</strong> An English + Arabic release via PR Newswire Middle East or Zawya, reposted on the website and LinkedIn.</li>
+<li><strong>Hold back one announcement for ADIPEC week</strong> (award, framework or ICV agreement) and sign it on the stand. State the JAFZA track record explicitly, now that Jereh is claiming JAFZA localisation.</li>
+<li><strong>Host a half-day gas seminar in Islamabad</strong> around POGEE, built on the Gambat reference, with partner OEM and licensor speakers. Cheaper than a stand, and it produces content.</li>
+</ol>
+<hr />
+<h3>7. GPS: Global Process Systems (Al Jaber Group)</h3>
+<p><strong>Positioning.</strong> "Modularised solutions on an EPC basis", "single-point responsibility": the same proposition as SPEC, with a stronger offshore angle (FPSO topsides, MOPU conversions, seawater injection) plus EPFs, gas sweetening and produced water.</p>
+<ul>
+<li><strong>Delivery centres:</strong> Dubai, Lagos, Kuala Lumpur (APAC HQ) and Singapore.</li>
+<li><strong>Flagship reference:</strong> 300 MMSCFD modular gas plant in Nigeria (<strong>ANOH</strong>, first gas Jan 2026).</li>
+<li><strong>Fabrication model:</strong> at least one flagship module (Bahrain LNG) was fabricated by a subcontractor in Thailand, which suggests an asset-light model.</li>
+<li><strong>Parent:</strong> Al Jaber Group has a history of debt restructuring (2014, extended 2017).</li>
+</ul>
+<p><strong>Marketing system.</strong> Project delivery → portfolio page organised by technology and named project, with hard numbers → paid directory and advertorial placements (Offshore Technology contractor page and whitepaper; energy-oil-gas.com). The press-release and event links are missing. There are two parallel domains (gps-intl.com and web.gps-intl.com). LinkedIn cadence could not be inspected.</p>
+<p><strong>Main events.</strong> None verified for 2021–2026. The Gastech 2026 stand in SPEC's workbook could not be confirmed. No evidence found at ADIPEC, OTC/OTC Asia, OPES, Iraq shows, iktva, Make it in the Emirates, NOG or Energy Asia.</p>
+<p><strong>Strong points.</strong></p>
+<ul>
+<li>Case studies directly comparable to SPEC's, with capacities.</li>
+<li>A marquee, recent Nigeria reference.</li>
+<li>A multi-hub footprint and a large parent.</li>
+</ul>
+<p><strong>Weak / missing areas.</strong></p>
+<ul>
+<li><strong>No visible 2021–26 events, press releases or trade coverage</strong>, including on ANOH first gas.</li>
+<li><strong>No local-content messaging</strong> despite the Lagos centre.</li>
+<li><strong>Duplicate domains and a thin newsroom.</strong></li>
+</ul>
+<p><strong>What SPEC can adopt.</strong></p>
+<ol>
+<li><strong>Copy the case-study grid.</strong> One page per technology, one per named project with capacity: Kirkuk 12,000 BPD, Fox Oil 6,500 BPD, Gambat 60 MMSCFD, WQ-1 skids (&gt;100 t modules), Nigeria 100 MMSCFD LPG FEED.</li>
+<li><strong>Own the milestone news GPS ignores.</strong> A fixed template for every load-out, FAT, first gas or award: web item → LinkedIn → pitch to Zawya / Oil &amp; Gas Middle East / BusinessDay Nigeria.</li>
+<li><strong>Publish Nigerian-content and Iraqi-content pages</strong> (partners, local hours, training). GPS has none, so this is easy differentiation in Nigerian bids where ANOH will be GPS's calling card.</li>
+</ol>
+<hr />
+<h2 id="d-spec-recommendations">D. SPEC recommendations</h2>
+<h3>SPEC compared with the patterns</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Pattern</th>
+<th>Who does it</th>
+<th>SPEC today</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Repeat presence at ADIPEC</td>
+<td>KBR, Petrofac, Fluor, CNPC, Jereh</td>
+<td>Last visible: ADIPEC 2021 (US Pavilion); visitors only in 2025 (workbook)</td>
+</tr>
+<tr>
+<td>Technical speaking / committee seats</td>
+<td>KBR, Fluor, Petrofac (executive)</td>
+<td>None visible</td>
+</tr>
+<tr>
+<td>Deal or MoU timed to an event</td>
+<td>Jereh (2024, 2025)</td>
+<td>None</td>
+</tr>
+<tr>
+<td>One release per show, syndicated</td>
+<td>Jereh</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Quantified local-content (ICV) story</td>
+<td>Petrofac, Jereh</td>
+<td>None, despite JAFZA fabrication</td>
+</tr>
+<tr>
+<td>Numeric case studies</td>
+<td>GPS, Fluor, Jereh (lists)</td>
+<td>Strong raw material on the website carousel; no project pages</td>
+</tr>
+<tr>
+<td>Fresh newsroom</td>
+<td>KBR, Fluor, Jereh</td>
+<td>Latest item Jan 2022</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Common practices among the strong marketers:</strong> ADIPEC as the anchor; technical speakers alongside the booth; quantified claims (MMSCFD, USD, ICV %); event → release → LinkedIn loops.
+<strong>Used mainly by the strongest (Jereh, KBR):</strong> pre-published stand programmes; deal signings in show week; multilingual syndication; an annual content compilation.
+<strong>Opportunities competitors leave open:</strong></p>
+<ul>
+<li>Gas-processing <strong>technical conferences</strong> in the GCC (GPA GCC, MEScon) are uncontested by the seven.</li>
+<li><strong>National shows</strong> in Iraq, Nigeria and Pakistan are not covered under their own names.</li>
+<li><strong>Package-level case studies</strong> are missing: Jereh has lists only, GPS has no news, CPECC has nothing in English.</li>
+<li><strong>Local content</strong> outside the UAE is missing: Nigeria, Iraq, Pakistan.</li>
+</ul>
+<p><strong>Where SPEC can differentiate rather than copy:</strong> be the <em>visible, engineer-led modular gas-processing specialist</em> for the Gulf, Iraq, Pakistan and Nigeria, with real JAFZA-built project proof. That is a niche the large EPCs don't speak to and the closest peer (GPS) doesn't market.</p>
+<h3>Practices SPEC should copy (max 10)</h3>
+<ol>
+<li><strong>A dated event landing page</strong> with stand number, talk schedule and a "book a meeting" form (KBR, Petrofac).</li>
+<li><strong>A one-page in-stand talk programme</strong>, 4–6 engineer talks, published a week before the show (KBR).</li>
+<li><strong>One announcement held back for ADIPEC week</strong> and signed on the stand (Jereh).</li>
+<li><strong>One bilingual (English/Arabic) release per event</strong>, syndicated via Zawya or PR Newswire ME, then reposted (Jereh).</li>
+<li><strong>One committee seat plus 1–2 technical papers a year</strong> (GPA GCC, ADIPEC technical programme) (Fluor, KBR).</li>
+<li><strong>A niche sponsorship paired with a paper</strong> instead of a second big booth (Fluor at GPA Europe).</li>
+<li><strong>An "ICV in numbers" page</strong> plus the award → local-people story loop (Petrofac).</li>
+<li><strong>A technology × project case-study grid</strong> with capacities and a gated case sheet (GPS, Fluor).</li>
+<li><strong>Technology-tagged news</strong> and one hard credential repeated everywhere (Frames).</li>
+<li><strong>A half-day in-country gas seminar</strong> in a priority market (Jereh in Pakistan).</li>
+</ol>
+<h3>Practices SPEC should NOT copy</h3>
+<ul>
+<li><strong>Headline partner sponsorships</strong> (CNPC at ADIPEC) or exhibiting at a long list of global shows (Jereh's one-offs): the cost-to-lead ratio is wrong for SPEC's size.</li>
+<li><strong>A broad energy-transition rebrand without delivered proof points.</strong> Petrofac's "new energies" story collapsed with the TenneT termination. Frames' hydrogen pivot left its O&amp;G newsroom frozen.</li>
+<li><strong>Multiple sub-brand domains and content platforms</strong> (Jereh, KBR, GPS). Keep one domain and one resource library.</li>
+<li><strong>Exhibiting without content.</strong> GPS's directory and advertorial presence produced no visible momentum.</li>
+</ul>
+<h3>Recommended event focus</h3>
+<p>Competitor counts refer to the seven management-defined competitors with evidence. "Wider signal" is the count from SPEC's own benchmark sheet (all competitor types).</p>
+<p><strong>Core (6)</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Event</th>
+<th>Dates</th>
+<th>Competitors found</th>
+<th>Why SPEC</th>
+<th>Format</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ADIPEC</strong></td>
+<td>2–5 Nov 2026; 2027 TBC</td>
+<td><strong>KBR (E 2024, Sp 2025–26), Petrofac (Sp 2023, 2025), Fluor (C/Sp 2024–26), CPECC via CNPC (Partner 2025–26), Jereh (E 2022–25): repeated.</strong> Wider signal: 56</td>
+<td>Home market and the cluster point; ADNOC, Chinese EPC and Petrofac Emirates buyers all present</td>
+<td><strong>2026:</strong> meetings-led walk-the-floor programme (stand booking is likely too late). <strong>2027:</strong> stand on the US or UAE pavilion with a talk programme and one signing</td>
+</tr>
+<tr>
+<td><strong>Gastech</strong></td>
+<td>Houston, 14–17 Sep 2027</td>
+<td>KBR (2023–26, C 2026), Fluor (Sp; 2026 wb), Jereh (E 2024), GPS (2026 wb, not verified). Wider: 30</td>
+<td>The gas show; Houston suits SPEC's US facility</td>
+<td>Pavilion stand or meetings plus a paper submission</td>
+</tr>
+<tr>
+<td><strong>NOG Energy Week</strong></td>
+<td>Abuja, 27 Jun–1 Jul 2027</td>
+<td>Jereh (2024 wb, not confirmed); GPS has Lagos office + ANOH. Wider: 19</td>
+<td>Nigeria LPG FEED reference; head-to-head with GPS</td>
+<td>Small stand (~USD 8.6k for 9 m²) or a local partner's stand (MJD noted in workbook) + Nigerian-content page</td>
+</tr>
+<tr>
+<td><strong>Iraq Expo OGEP (Basra)</strong>, or the Baghdad Iraq Intl O&amp;G Exhibition</td>
+<td>Basra ~Sep 2027</td>
+<td>CNPC (Baghdad 2023–26, STRONG); KBR has live Iraq work but no show presence. Wider (OGEP): 5</td>
+<td>SPEC's strongest references are Iraqi (Kirkuk, Fox Oil, WQ-1)</td>
+<td>Partner or pavilion stand + Kirkuk case study; decide Basra vs Baghdad on client mix</td>
+</tr>
+<tr>
+<td><strong>GPA GCC Chapter Technical Conference</strong></td>
+<td>2027 TBC</td>
+<td><strong>None of the seven verified.</strong> This is a white-space choice (Fluor's GPA Europe pattern shows the model)</td>
+<td>Gas-processing operators (Aramco, ADNOC, Bapco, QatarEnergy) at low cost (associate membership USD 2.5k/yr)</td>
+<td>Membership + one paper + committee nomination</td>
+</tr>
+<tr>
+<td><strong>Make it in the Emirates</strong></td>
+<td>Abu Dhabi, 3–6 May 2027</td>
+<td>Petrofac (2026, weak). Wider: 12 (incl. Bechtel, McDermott, NMDC)</td>
+<td>ADNOC ICV channel; matches "fabricated in JAFZA" against Jereh's new JAFZA claim</td>
+<td>Visitor + ADNOC supplier sessions; stand only once the ICV page and certificate are ready</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Secondary / targeted (5)</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Event</th>
+<th>Competitors found</th>
+<th>Rationale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>POGEE</strong>, Islamabad, 27–29 Jan 2027</td>
+<td>None of the seven (Jereh runs its own Pakistan seminar instead)</td>
+<td>Pakistan home market (Gambat). Pair a small shell stand (~USD 3k) with a SPEC-hosted half-day gas seminar</td>
+</tr>
+<tr>
+<td><strong>iktva Forum</strong> (date TBC)</td>
+<td>KBR Aramco localisation MoU (undated); Fluor Aramco LTA 2026; CPECC Jafurah. No event evidence</td>
+<td>Saudi gas build-out (Jafurah). Attend once announced; target Chinese/US EPC package buyers</td>
+</tr>
+<tr>
+<td><strong>GPA Europe Annual Conference</strong>, Cologne, 2–4 Jun 2027</td>
+<td>Fluor (Gold Sponsor + 2 papers 2026)</td>
+<td>Technical authority with European licensors and EPCs; paper submission, not a stand</td>
+</tr>
+<tr>
+<td><strong>OTC</strong>, Houston, 3–5 May 2027</td>
+<td>Jereh (E 2022). Wider: 18</td>
+<td>Visit only via the US team, unless a US Pavilion slot is cheap</td>
+</tr>
+<tr>
+<td><strong>WPC Energy Congress</strong>, Riyadh, 11–15 Oct 2026</td>
+<td>No evidence for KBR, Petrofac or Jereh; others not checked. Wider: 19</td>
+<td>One-off (rotating). Visitor pass only (free exhibition entry); use it for Saudi meetings</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Monitor / low priority:</strong> EGYPES, OPES, MEOS GEO, Middle East Water Week (Produced Water: relevant to PWT, but none of the seven verified), MEScon, CRU Sulphur, Laurance Reid (attend for learning only), GPA Midstream Convention and Technical Conference, Produced Water Society, ASME PVP, Turbomachinery &amp; Pump Symposia, ACHEMA / ACHEMA ME, cippe (supplier scouting; Jereh's launch pad), SPE Offshore Europe, ONS, OMC, Global Energy Show Canada, Permian Basin, Baku Energy Week, Libya Energy Summit, NIES, PNC, SPE NAICE, NOGOF, Oil &amp; Gas Asia Lahore, WGC 2028.</p>
+<h3>12-month marketing priorities (Oct 2026 – Sep 2027)</h3>
+<ol>
+<li><strong>ADIPEC 2026 meetings campaign (now to 5 Nov).</strong> Pre-book 20–30 meetings: CPECC and Chinese EPC procurement for ADNOC Onshore South East, Petrofac Emirates, KBR's Iraq team, and ADNOC group operators that used Frames packages. Post a "Meet SPEC at ADIPEC" page and send a one-page capability sheet. Follow up within 30 days with a 3-touch email sequence. Open 2027 stand/pavilion talks during the show.</li>
+<li><strong>Project reference library (by Dec 2026).</strong> Five project pages with capacity, scope, client (where permitted) and photography, plus gated 2-page PDF case sheets. Commission a project photography shoot at the JAFZA yard: the site README already flags photography as the biggest gap.</li>
+<li><strong>Restart the newsroom (from Nov 2026).</strong> A milestone template (award, FAT, load-out, start-up), at least 2 items a month, tagged by technology. The current latest item is Jan 2022.</li>
+<li><strong>ICV and local-content pages (Q1 2027).</strong> UAE (JAFZA hours, local spend, Emiratis), Pakistan, Iraq and Nigeria, with numbers. Reuse them in tenders and stand graphics.</li>
+<li><strong>Gas-processing technical LinkedIn series (from Nov 2026).</strong> Two posts a month by named engineers: selection guides (amine vs physical solvent, glycol vs mol sieve, NGL recovery options) and lessons from Gambat, Kirkuk and WQ-1. Compile them into an annual "SPEC Technical Notes" PDF.</li>
+<li><strong>Technical authority track (Q1–Q2 2027).</strong> Join the GPA GCC Chapter, submit 2 abstracts (GPA GCC, ADIPEC 2027 technical programme) and nominate one senior process engineer for a committee.</li>
+<li><strong>Pakistan push (Jan 2027).</strong> POGEE shell stand plus a SPEC-hosted half-day gas seminar in Islamabad, with OEM and licensor co-speakers.</li>
+<li><strong>Nigeria push (Jun–Jul 2027).</strong> NOG Energy Week with the local partner, a Nigerian-content page and the LPG FEED case study, positioned against GPS's ANOH.</li>
+<li><strong>Iraq presence (Sep 2027).</strong> Basra OGEP or Baghdad, with the Kirkuk and Fox Oil gasoline complexes as headline references, plus an Arabic case sheet.</li>
+<li><strong>Event operating standard (all events).</strong> Before: landing page + talk schedule + meeting invites. During: one bilingual release + daily LinkedIn. After: lead scoring + a 30-day nurture. Report cost per qualified meeting into the existing event-cost workbook.</li>
+</ol>
+<hr />
+<h2 id="evidence-register-key-sources">Evidence register (key sources)</h2>
+<p><strong>KBR</strong></p>
+<ul>
+<li>ADIPEC 2024 event page: <a href="https://www.kbr.com/en/insights-news/event/adipec-2024" target="_blank" rel="noopener">https://www.kbr.com/en/insights-news/event/adipec-2024</a></li>
+<li>ADIPEC 2024 stand talk schedule: <a href="https://www.kbr.com/sites/default/files/documents/2024-10/ADIPEC-2024-KBR-Presentation-Schedule.pdf" target="_blank" rel="noopener">https://www.kbr.com/sites/default/files/documents/2024-10/ADIPEC-2024-KBR-Presentation-Schedule.pdf</a></li>
+<li>ADIPEC 2025 speaker: <a href="https://www.adipec.com/speaker-root-2025/downstream-technical-programme/nimit-shah/" target="_blank" rel="noopener">https://www.adipec.com/speaker-root-2025/downstream-technical-programme/nimit-shah/</a></li>
+<li>ADIPEC 2026 CEO speaker: <a href="https://www.adipec.com/speaker-root-2026/strategic-speakers/stuart-bradie/" target="_blank" rel="noopener">https://www.adipec.com/speaker-root-2026/strategic-speakers/stuart-bradie/</a></li>
+<li>Gastech 2024: <a href="https://www.kbr.com/en/insights-news/event/gastech-2024" target="_blank" rel="noopener">https://www.kbr.com/en/insights-news/event/gastech-2024</a></li>
+<li>Gastech governing body: <a href="https://www.gastechevent.com/speaker-collection/governing-body/mona-bhagat/" target="_blank" rel="noopener">https://www.gastechevent.com/speaker-collection/governing-body/mona-bhagat/</a></li>
+<li>LNG2026 speaker: <a href="https://lng2026.com/speakers/nimit-m-shah" target="_blank" rel="noopener">https://lng2026.com/speakers/nimit-m-shah</a></li>
+<li>Spin-off: <a href="https://investors.kbr.com/news-and-events/spin-off-information/" target="_blank" rel="noopener">https://investors.kbr.com/news-and-events/spin-off-information/</a></li>
+<li>Majnoon EPCM renewal: <a href="https://www.kbr.com/en/insights-news/press-release/kbr-secures-two-year-renewal-epcm-contract-basra-oil-company-majnoon-oil-field-iraq" target="_blank" rel="noopener">https://www.kbr.com/en/insights-news/press-release/kbr-secures-two-year-renewal-epcm-contract-basra-oil-company-majnoon-oil-field-iraq</a></li>
+<li>Technical Journal: <a href="https://www.kbr.com/en/insights-news/stories/kbr-publishes-latest-edition-its-prestigious-technical-journal-celebrating-global-thought-leadership" target="_blank" rel="noopener">https://www.kbr.com/en/insights-news/stories/kbr-publishes-latest-edition-its-prestigious-technical-journal-celebrating-global-thought-leadership</a></li>
+</ul>
+<p><strong>Petrofac</strong></p>
+<ul>
+<li>ADIPEC 2025 speaker: <a href="https://www.adipec.com/speaker-root-2025/decarbonisation-programme/elie-lahoud/" target="_blank" rel="noopener">https://www.adipec.com/speaker-root-2025/decarbonisation-programme/elie-lahoud/</a></li>
+<li>Administration: <a href="https://www.offshorewind.biz/2025/10/27/petrofac-files-for-administration-after-lost-tennet-contracts" target="_blank" rel="noopener">https://www.offshorewind.biz/2025/10/27/petrofac-files-for-administration-after-lost-tennet-contracts</a></li>
+<li>Asset Solutions sale: <a href="https://www.petrofac.com/media/news/sale-of-petrofac-asset-solutions-to-cbi-completes/" target="_blank" rel="noopener">https://www.petrofac.com/media/news/sale-of-petrofac-asset-solutions-to-cbi-completes/</a></li>
+<li>Petrofac Emirates sale: <a href="https://guest.meed.com/petrofac-completes-sale-of-abu-dhabi-business-unit/" target="_blank" rel="noopener">https://guest.meed.com/petrofac-completes-sale-of-abu-dhabi-business-unit/</a></li>
+<li>ICV in numbers: <a href="https://petrofac.com/petrofacts/icv-in-numbers" target="_blank" rel="noopener">https://petrofac.com/petrofacts/icv-in-numbers</a></li>
+<li>Habshan award: <a href="https://www.petrofac.com/media/news/petrofac-selected-by-adnoc-gas-for-us-330-million-habshan-project" target="_blank" rel="noopener">https://www.petrofac.com/media/news/petrofac-selected-by-adnoc-gas-for-us-330-million-habshan-project</a></li>
+<li>Event page model: <a href="https://www.petrofac.com/meet-us/global-offshore-wind-2023/" target="_blank" rel="noopener">https://www.petrofac.com/meet-us/global-offshore-wind-2023/</a></li>
+</ul>
+<p><strong>Fluor</strong></p>
+<ul>
+<li>ADIPEC 2026 committee: <a href="https://www.adipec.com/speaker-root-2026/downstream-technical-committee/fred-baars/" target="_blank" rel="noopener">https://www.adipec.com/speaker-root-2026/downstream-technical-committee/fred-baars/</a></li>
+<li>ADIPEC 2025 speaker: <a href="https://www.adipec.com/speaker-root-2025/downstream-chemical-programme/charles-e-mcmanemin/" target="_blank" rel="noopener">https://www.adipec.com/speaker-root-2025/downstream-chemical-programme/charles-e-mcmanemin/</a></li>
+<li>GPA Europe 2026: <a href="https://www.gpaeurope.com/event/gpae-annual-conference-2026" target="_blank" rel="noopener">https://www.gpaeurope.com/event/gpae-annual-conference-2026</a></li>
+<li>Aramco agreement: <a href="https://newsroom.fluor.com/news-releases/news-details/2026/Fluor-Enters-into-Long-Term-Agreement-with-Aramco/default.aspx" target="_blank" rel="noopener">https://newsroom.fluor.com/news-releases/news-details/2026/Fluor-Enters-into-Long-Term-Agreement-with-Aramco/default.aspx</a></li>
+<li>Stork divestment (10-K): <a href="https://www.sec.gov/Archives/edgar/data/1124198/000162828025005924/flr-20241231.htm" target="_blank" rel="noopener">https://www.sec.gov/Archives/edgar/data/1124198/000162828025005924/flr-20241231.htm</a></li>
+<li>AIChE 2025 sponsor: <a href="https://aiche.org/conferences/aiche-spring-meeting-and-global-congress-on-process-safety/2025/sponsor/fluor-corporation" target="_blank" rel="noopener">https://aiche.org/conferences/aiche-spring-meeting-and-global-congress-on-process-safety/2025/sponsor/fluor-corporation</a></li>
+</ul>
+<p><strong>CPECC / CNPC</strong></p>
+<ul>
+<li>ADIPEC 2025 partner: <a href="https://www.adipec.com/sponsorship/2025-partners-and-sponsors/partner/cnpc" target="_blank" rel="noopener">https://www.adipec.com/sponsorship/2025-partners-and-sponsors/partner/cnpc</a></li>
+<li>ADIPEC 2026 partner: <a href="https://www.adipec.com/sponsorship/2026-partners-and-sponsors/partners/cnpc/" target="_blank" rel="noopener">https://www.adipec.com/sponsorship/2026-partners-and-sponsors/partners/cnpc/</a></li>
+<li>ADIPEC 2024 coverage: <a href="https://www.chinadaily.com.cn/a/202411/05/WS672ac573a310f1265a1cbb1b.html" target="_blank" rel="noopener">https://www.chinadaily.com.cn/a/202411/05/WS672ac573a310f1265a1cbb1b.html</a></li>
+<li>Baghdad exhibition (Xinhua): <a href="https://www.news.cn/world/20260909/394b9f54090c458a8aab15a93d5790ab/c.html" target="_blank" rel="noopener">https://www.news.cn/world/20260909/394b9f54090c458a8aab15a93d5790ab/c.html</a></li>
+<li>ADNOC Onshore subcontracts: <a href="https://www.meed.com/chinese-firm-awards-sub-contracts-on-adnoc-onshore-project" target="_blank" rel="noopener">https://www.meed.com/chinese-firm-awards-sub-contracts-on-adnoc-onshore-project</a></li>
+<li>Jafurah frontrunner: <a href="https://guest.meed.com/frontrunner-emerges-for-jafurah-fifth-expansion-phase/" target="_blank" rel="noopener">https://guest.meed.com/frontrunner-emerges-for-jafurah-fifth-expansion-phase/</a></li>
+</ul>
+<p><strong>Frames</strong></p>
+<ul>
+<li>Acquisition: <a href="https://www.frames-group.com/plug-power-completes-acquisition-of-frames-group/" target="_blank" rel="noopener">https://www.frames-group.com/plug-power-completes-acquisition-of-frames-group/</a></li>
+<li>Plug Power Q3 2025 10-Q: <a href="https://www.sec.gov/Archives/edgar/data/1093691/000110465925109279/plug-20250930x10q.htm" target="_blank" rel="noopener">https://www.sec.gov/Archives/edgar/data/1093691/000110465925109279/plug-20250930x10q.htm</a></li>
+<li>Newsroom: <a href="https://www.frames-group.com/news/" target="_blank" rel="noopener">https://www.frames-group.com/news/</a></li>
+<li>Dubai office: <a href="https://www.arabianindustry.com/oil-gas/news/2016/mar/27/frames-opens-dubai-office-5332223/" target="_blank" rel="noopener">https://www.arabianindustry.com/oil-gas/news/2016/mar/27/frames-opens-dubai-office-5332223/</a></li>
+</ul>
+<p><strong>Jereh</strong></p>
+<ul>
+<li>ADIPEC 2022: <a href="https://www.jereh.com/en/news/news-detail-614921.htm" target="_blank" rel="noopener">https://www.jereh.com/en/news/news-detail-614921.htm</a></li>
+<li>ADIPEC 2023: <a href="https://www.prnewswire.com/ae/news-releases/low-carbon-high-intelligence-enhanced-efficiency-jereh-showcases-at-adipec-2023-301950041.html" target="_blank" rel="noopener">https://www.prnewswire.com/ae/news-releases/low-carbon-high-intelligence-enhanced-efficiency-jereh-showcases-at-adipec-2023-301950041.html</a></li>
+<li>ADIPEC 2024 ADNOC award: <a href="https://mediaoffice.abudhabi/en/energy/at-adipec-2024-adnoc-awards-epc-contract-to-jereh-oil-gas-engineering-cooperation-to-extend-ai-powered-well-digitalisation-programme-across-2000-wells" target="_blank" rel="noopener">https://mediaoffice.abudhabi/en/energy/at-adipec-2024-adnoc-awards-epc-contract-to-jereh-oil-gas-engineering-cooperation-to-extend-ai-powered-well-digitalisation-programme-across-2000-wells</a></li>
+<li>ADIPEC 2025: <a href="https://www.jereh.com/en/news/news-detail-616225.htm" target="_blank" rel="noopener">https://www.jereh.com/en/news/news-detail-616225.htm</a></li>
+<li>Gastech 2024: <a href="https://www.jereh.com/en/news/news-detail-616154.htm" target="_blank" rel="noopener">https://www.jereh.com/en/news/news-detail-616154.htm</a></li>
+<li>OTC 2022: <a href="https://jereh.com/en/news/news-detail-614880.htm" target="_blank" rel="noopener">https://jereh.com/en/news/news-detail-614880.htm</a></li>
+<li>cippe 2025: <a href="https://www.jereh.com/en/news/news-detail-616182.htm" target="_blank" rel="noopener">https://www.jereh.com/en/news/news-detail-616182.htm</a></li>
+<li>JAFZA hub: <a href="https://www.jereh.com/en/news/news-detail-616152.htm" target="_blank" rel="noopener">https://www.jereh.com/en/news/news-detail-616152.htm</a></li>
+<li>Bapco EPCC: <a href="https://www.jereh.com/en/news/news-detail-616156.htm" target="_blank" rel="noopener">https://www.jereh.com/en/news/news-detail-616156.htm</a></li>
+<li>Pakistan seminar: <a href="https://jereh.com/en/news/news-detail-616151.htm" target="_blank" rel="noopener">https://jereh.com/en/news/news-detail-616151.htm</a></li>
+</ul>
+<p><strong>GPS</strong></p>
+<ul>
+<li>About: <a href="https://gps-intl.com/about/" target="_blank" rel="noopener">https://gps-intl.com/about/</a></li>
+<li>Nigeria 300 MMSCFD case study: <a href="https://gps-intl.com/portfolio/modular-gas-processing-plant-nigeria/" target="_blank" rel="noopener">https://gps-intl.com/portfolio/modular-gas-processing-plant-nigeria/</a></li>
+<li>ANOH award (OGJ): <a href="https://www.ogj.com/refining-processing/gas-processing/article/14196827/funding-secured-for-nigerias-anoh-gas-processing-plant" target="_blank" rel="noopener">https://www.ogj.com/refining-processing/gas-processing/article/14196827/funding-secured-for-nigerias-anoh-gas-processing-plant</a></li>
+<li>ANOH first gas (Seplat): <a href="https://s23.q4cdn.com/175719177/files/doc_news/ANOH-Gas-Project-Achieves-First-Gas-2026.pdf" target="_blank" rel="noopener">https://s23.q4cdn.com/175719177/files/doc_news/ANOH-Gas-Project-Achieves-First-Gas-2026.pdf</a></li>
+<li>Al Jaber Group: <a href="https://aljaber.com/companies/global-process-systems/" target="_blank" rel="noopener">https://aljaber.com/companies/global-process-systems/</a></li>
+</ul>
+<p><strong>Open gaps to close in a follow-up pass</strong> (needs direct access to the event sites):</p>
+<ul>
+<li>CPECC at Gastech, iktva, cippe, WPC 2026 and Basra OGEP</li>
+<li>Petrofac stand confirmation for ADIPEC 2022/24/26</li>
+<li>GPS at Gastech 2026</li>
+<li>Frames at OPES, NOG and GPA Europe</li>
+<li>Jereh at NOG 2024</li>
+<li>LinkedIn posting cadence for all seven</li>
+</ul>
+</main>
+<footer>Evidence is drawn from official event programmes, partner lists, company newsrooms and filings, as surfaced by search. Cells marked "Not checked" were not researched, and absence of evidence is not proof of absence.</footer>
+</div>
